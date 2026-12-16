@@ -1,540 +1,429 @@
 <!doctype html>
-<html lang="ar">
+<html lang="ar" dir="rtl" data-lang="ar">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Programming and Web Development student in Riyadh: projects, achievements, and skills.">
+<title>Dana Mohammad Alanazi | Portfolio</title>
+<meta name="claude:search" content="A bilingual Arabic and English personal portfolio for a programming and embedded systems developer. Visitors browse featured hardware and AI projects with rotating 3D models, a record of awards by year, course project galleries, expertise and credentials. Calm, formal graphite and white design with fine technical line drawings, following the system light or dark theme.">
+<meta name="description" content="Dana Mohammad Alanazi — programming, embedded systems and web development. Projects, awards and skills.">
 <meta property="og:title" content="Dana Mohammad Alanazi | Portfolio">
-<meta property="og:description" content="Programming and Web Development student in Riyadh: projects, achievements, and skills.">
+<meta property="og:description" content="Programming, embedded systems and web development. Projects, awards and skills.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://dalanazi.github.io/">
-<style>:root{padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px)}body{margin:0;font-size:14px}img{max-width:100%}[hidden]{display:none!important}</style>
-<title>Dana Mohammad Alanazi | Portfolio</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Lalezar&family=Readex+Pro:wght@300;400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@300;400;600&family=IBM+Plex+Sans+Arabic:wght@300;400;500&family=IBM+Plex+Sans:wght@300;400;500&display=swap">
 <style>
-/* Layout: a midnight sky. Her name is drawn as a constellation, wins shine as a row of big results, and the two lead projects are solid blocks of colour against the night. */
-:root {
-  color-scheme: dark;
-  --night: #0D1829; --deep: #16243A; --star: #F4F6FA; --haze: #AEBBCF; --line: #2A3A54;
-  --pink: #9DB8D9; --gold: #CBAA66; --aqua: #8FB6C6;
-  --display: "Lalezar", "Readex Pro", Tahoma, sans-serif;
-  --body: "Readex Pro", "Segoe UI", Tahoma, sans-serif;
-  --mono: "IBM Plex Mono", "Courier New", monospace;
-}
-body { background: var(--night); color: var(--star); font-family: var(--body); font-weight: 300; font-size: 16px; line-height: 1.75;
-  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 0 48px; }
-#aurora { position: fixed; inset: -12%; pointer-events: none; z-index: 0; background: radial-gradient(45% 45% at 82% 14%, rgba(100,130,190,.14), transparent 70%), radial-gradient(45% 50% at 12% 52%, rgba(90,150,170,.09), transparent 70%), radial-gradient(45% 45% at 72% 90%, rgba(203,170,102,.07), transparent 70%); }
-#sky { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 0; }
-#app { position: relative; z-index: 1; max-width: 1080px; margin-inline: auto; display: grid; gap: 80px; }
-#app[data-lang="ar"] .e, #app[data-lang="en"] .a { display: none; }
-a { color: inherit; text-underline-offset: 3px; }
-:focus-visible { outline: 2px solid var(--aqua); outline-offset: 3px; }
-h1, h2, h3, p, ul, ol { margin: 0; padding: 0; }
-ul, ol { list-style: none; }
-b { font-weight: 500; }
-h1, h2, h3 { font-family: var(--display); font-weight: 400; text-wrap: balance; line-height: 1.2; }
-h2 { font-size: 2.5rem; color: var(--gold); }
-.mono { font-family: var(--mono); font-variant-numeric: tabular-nums; }
-.label { font-size: .875rem; color: var(--haze); }
-
-.top { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding-block: 20px; flex-wrap: wrap; margin-bottom: -56px; }
-.top nav { display: flex; gap: 20px; align-items: center; flex-wrap: wrap; }
-.top nav a { text-decoration: none; color: var(--haze); font-size: .9375rem; }
-.top nav a:hover { color: var(--aqua); }
-.brand { font-family: var(--display); font-size: clamp(1.875rem, 4vw, 2.75rem); line-height: 1.2; color: var(--gold); }
-button { font: inherit; font-weight: 500; color: var(--night); background: var(--aqua); border: 0; border-radius: 999px; padding: 4px 16px; cursor: pointer; }
-button:hover { background: var(--star); }
-
-.hero { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 40px; align-items: center; }
-.hero > div { min-width: 0; display: grid; gap: 20px; }
-.hero h1 { font-size: clamp(2.75rem, 7vw, 5rem); line-height: 1.1; }
-.hero h1 em { font-style: normal; color: var(--gold); background: linear-gradient(100deg, var(--gold), var(--pink), var(--gold)); background-size: 220% 100%; -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
-.orbitbar { position: fixed; top: env(safe-area-inset-top, 0px); inset-inline-start: 0; height: 2px; width: 0; background: var(--gold); z-index: 5; }
-.orbitbar::after { content: ""; position: absolute; top: -3px; inset-inline-end: -4px; width: 8px; height: 8px; border-radius: 50%; background: var(--gold); box-shadow: 0 0 12px var(--gold); }
-.wins li { transition: transform .3s ease; }
-.log li { transition: background-color .25s ease; }
-.log li:hover { background: rgba(147, 183, 228, .07); }
-.top nav a { position: relative; }
-.top nav a::after { content: ""; position: absolute; inset-inline: 0; bottom: -3px; height: 1px; background: var(--aqua); transform: scaleX(0); transition: transform .25s ease; }
-.top nav a:hover::after { transform: scaleX(1); }
-.rise { opacity: .15; transform: translateY(24px); }
-.go { transition: opacity .7s ease, transform .7s ease; }
-@media (prefers-reduced-motion: no-preference) {
-  @keyframes sweep { to { background-position: -220% 0; } }
-}
-.who { font-size: 1.125rem; color: var(--aqua); font-weight: 500; }
-.lede { max-width: 56ch; font-size: 1.0625rem; }
-.coop { color: var(--haze); font-size: .9375rem; }
-.coop b { color: var(--star); }
-.motto { position: relative; display: grid !important; place-items: center; min-height: 300px; }
-.motto svg { position: absolute; inset: 0; width: 100%; height: 100%; }
-.motto ellipse { fill: none; stroke: var(--line); }
-.motto circle { fill: var(--gold); }
-.motto circle.alt { fill: var(--aqua); }
-.motto .sat rect { fill: var(--pink); }
-.motto p { position: relative; text-align: center; font-family: var(--display); font-size: clamp(2.5rem, 5vw, 3.75rem); line-height: 1.15; color: var(--gold); max-width: 8.5em; text-wrap: balance; }
-
-.wins { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; margin-top: -32px; }
-.wins li { display: grid; gap: 2px; align-content: start; padding: 16px 0 0; border-top: 3px solid var(--c); min-width: 0; }
-.wins strong { font-family: var(--display); font-weight: 400; font-size: 2rem; line-height: 1.2; color: var(--c); }
-
-section { display: grid; gap: 28px; }
-.stack { display: grid; gap: 20px; }
-.project { --ink: var(--star); background: var(--bg); color: var(--ink); border: 1px solid var(--line); border-radius: 10px; padding: 36px; transition: transform .35s ease, border-color .35s ease, box-shadow .35s ease; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.7fr); gap: 16px 48px; }
-.project.gold { --bg: rgba(22, 36, 58, .82); }
-.project:hover { border-color: var(--gold); }
-.project.pink { --bg: rgba(22, 36, 58, .82); }
-.project > div { min-width: 0; display: grid; gap: 12px; align-content: start; }
-.project h3 { font-size: 2.75rem; }
-.project p, .project li { font-weight: 400; }
-.tags { display: grid; gap: 2px; }
-.tags li { font-weight: 500 !important; }
-.tags li::before { content: "★ "; color: var(--gold); }
-.meta { font-size: .875rem; }
-
-.flow { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); margin-top: 8px; }
-.flow li { position: relative; padding-top: 14px; padding-inline-end: 12px; display: grid; gap: 2px; align-content: start; min-width: 0; border-top: 2px solid var(--ink); }
-.flow li::before { content: ""; position: absolute; top: -7px; inset-inline-start: 0; width: 12px; height: 12px; background: var(--bg); border: 2px solid var(--ink); border-radius: 50%; }
-.flow li.key::before { background: var(--ink); }
-.flow b { font-weight: 600; line-height: 1.4; }
-.flow span { font-size: .875rem; line-height: 1.5; }
-
-.facts { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--ink); }
-.facts div { min-width: 0; display: grid; align-content: start; }
-.facts strong { font-family: var(--display); font-weight: 400; font-size: 1.75rem; line-height: 1.2; }
-.facts span { font-size: .8125rem; line-height: 1.5; }
-.stage { font-size: .875rem; }
-.stage a { font-weight: 500; }
-.shot { width: 100%; max-width: 100%; height: auto; display: block; border-radius: 6px; margin-top: 4px; }
-@media (max-width: 560px) { .facts { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-.stage3d { color: var(--star); padding: 0; display: grid; gap: 6px; }
-.stage3d canvas { width: 100%; aspect-ratio: 5 / 4; display: block; cursor: grab; touch-action: pan-y; }
-.stage3d canvas:active { cursor: grabbing; }
-.stage3d label, .stage3d p { font-size: .8125rem; font-weight: 400; color: var(--haze); }
-.stage3d label { display: grid; gap: 2px; }
-.stage3d input { width: 100%; accent-color: var(--gold); margin: 0; }
-.others { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; padding-top: 12px; }
-.others li { display: grid; gap: 2px; align-content: start; }
-
-.log li { display: grid; grid-template-columns: 96px minmax(0, 1fr) auto; gap: 4px 24px; padding-block: 12px; border-top: 1px solid var(--line); align-items: baseline; }
-.log time, .log .nd { font-size: .875rem; color: var(--haze); }
-.log p { min-width: 0; }
-.log small { display: block; font-size: .875rem; color: var(--haze); }
-.chip { font-size: .8125rem; font-weight: 500; border-radius: 999px; padding: 1px 12px; white-space: nowrap; background: var(--deep); color: var(--haze); }
-.chip.hot { background: var(--gold); color: var(--night); }
-
-.skills { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 32px; }
-.skills div { display: grid; gap: 8px; align-content: start; min-width: 0; }
-.skills h3, .two h3 { font-size: 1.375rem; color: var(--aqua); }
-
-.two { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 48px; }
-.two > div { display: grid; gap: 16px; align-content: start; min-width: 0; }
-.list li { padding-block: 8px; border-top: 1px solid var(--line); }
-.list small { display: block; color: var(--haze); font-size: .875rem; }
-
-.contact { background: var(--gold); color: #0D1829; padding: 36px; display: grid; gap: 12px; }
-.contact h2 { color: inherit; }
-.contact p { font-weight: 400; }
-.contact .row { display: flex; gap: 12px 32px; flex-wrap: wrap; align-items: center; }
-.contact .addr { overflow-wrap: anywhere; user-select: all; min-width: 0; font-weight: 500; }
-.contact a { font-weight: 500; }
-.contact button { background: #0D1829; color: var(--star); }
-.contact .cv { background: #0D1829; color: var(--star); padding: 4px 16px; border-radius: 999px; text-decoration: none; }
-.contact .cv:hover { background: var(--star); color: #0D1829; }
-.contact button:hover { background: var(--star); color: #0D1829; }
-
-:root { --violet: #9DA9D6; --coral: #D9B98A; --rose: #B9C6DC; --ok: #8FD3B0; }
-h2 { background: linear-gradient(95deg, var(--c1, var(--gold)), var(--c2, var(--coral))); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; justify-self: start; }
-#projects { --c1: var(--gold); --c2: var(--coral); }
-#log { --c1: var(--aqua); --c2: var(--pink); }
-#skills { --c1: var(--violet); --c2: var(--aqua); }
-.two > div:first-child { --c1: var(--rose); --c2: var(--gold); }
-.two > div:last-child { --c1: var(--aqua); --c2: var(--violet); }
-.contact h2 { background: none; -webkit-text-fill-color: currentColor; }
-.project.gold { box-shadow: 0 0 60px rgba(140, 201, 201, .12); }
-.project.pink { box-shadow: 0 0 60px rgba(255, 127, 176, .12); }
-.project.gold:hover { border-color: var(--aqua); }
-.project.pink:hover { border-color: var(--rose); }
-.chip.hot { background: linear-gradient(95deg, var(--gold), var(--coral)); }
-.skills > div:nth-child(1) h3 { color: var(--aqua); }
-.skills > div:nth-child(2) h3 { color: var(--pink); }
-.skills > div:nth-child(3) h3 { color: var(--violet); }
-.skills > div:nth-child(4) h3 { color: var(--coral); }
-.top button { background: linear-gradient(95deg, var(--aqua), var(--violet)); }
-.contact { background: var(--gold); border-radius: 10px; }
-#skills { position: relative; }
-#rain { position: absolute; inset: -24px 0; width: 100%; height: calc(100% + 48px); pointer-events: none; opacity: .22; }
-#skills > h2, #skills > .skills { position: relative; }
-.lab { display: grid; grid-template-columns: minmax(0, 1fr); }
-.pitch { font-family: var(--display); font-size: 1.5rem; line-height: 1.4; max-width: 34em; }
-.term { background: rgba(8, 13, 26, .86); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; box-shadow: 0 0 50px rgba(169, 139, 255, .14); min-width: 0; }
-.term .bar { display: flex; gap: 6px; align-items: center; padding: 10px 14px; border-bottom: 1px solid var(--line); font-family: var(--mono); font-size: .75rem; color: var(--haze); }
-.term .bar i { width: 10px; height: 10px; border-radius: 50%; }
-.term .bar span { margin-inline-start: 8px; }
-#tty { font-family: var(--mono); font-size: .875rem; line-height: 1.7; padding: 14px 16px; height: 16.5em; overflow-y: auto; }
-#cmd { display: flex; align-items: center; gap: 8px; padding: 8px 16px; border-top: 1px solid var(--line); font-family: var(--mono); font-size: .875rem; color: var(--aqua); }
-#cmdin { flex: 1; min-width: 0; background: none; border: 0; outline: 0; color: var(--star); font: inherit; font-size: 16px; caret-color: var(--ok); }
-#cmdin::placeholder { color: var(--haze); opacity: .8; }
-.hints { display: flex; flex-wrap: wrap; gap: 6px; padding: 0 16px 12px; }
-.hints button { font-family: var(--mono); font-size: .75rem; font-weight: 400; background: none; color: var(--haze); border: 1px solid var(--line); padding: 2px 10px; }
-.hints button:hover { background: var(--deep); color: var(--ok); }
-#tty div { white-space: pre-wrap; overflow-wrap: anywhere; min-height: 1.7em; }
-#tty .c { color: var(--star); }
-#tty .c::before { content: "dana@riyadh:~$ "; color: var(--aqua); }
-#tty .o { color: var(--ok); }
-#tty .w { color: var(--gold); }
-#tty .caret { display: inline-block; width: .55em; height: 1em; vertical-align: -2px; background: var(--ok); margin-inline-start: 2px; }
-@media (prefers-reduced-motion: no-preference) {
-  @keyframes ping { 0%, 100% { opacity: .15; } 40% { opacity: 1; } }
-  #tty .caret { animation: blink 1s steps(2) infinite; }
-  @keyframes blink { 50% { opacity: 0; } }
-  @keyframes flow { to { background-position: 100% 0; } }
-}
-#bot { position: fixed; left: 0; bottom: calc(10px + env(safe-area-inset-bottom, 0px)); width: 68px; height: 84px; padding: 0; background: none; border: 0; border-radius: 0; z-index: 6; cursor: pointer; will-change: transform; }
-#bot:hover { background: none; }
-#bot svg { width: 100%; height: 100%; display: block; overflow: visible; filter: drop-shadow(0 6px 10px rgba(0, 0, 0, .45)); }
-#bot .shell { fill: var(--star); }
-#bot .trim { fill: var(--violet); }
-#bot .visor { fill: var(--night); }
-#bot .eye { fill: var(--ok); }
-#bot .glow { fill: var(--coral); }
-#bot .stem { stroke: var(--star); stroke-width: 3; stroke-linecap: round; fill: none; }
-#bot .wheel { fill: var(--night); stroke: var(--aqua); stroke-width: 3; }
-#bot .spoke { stroke: var(--aqua); stroke-width: 2; }
-#bot .arm { transform-box: fill-box; transform-origin: 50% 0; transition: transform .3s ease; }
-#bot.point .arm { transform: rotate(-135deg); }
-#bot.walk .body { animation: bob .28s ease-in-out infinite alternate; }
-@keyframes bob { to { transform: translateY(-2.5px); } }
-#say { position: fixed; bottom: calc(100px + env(safe-area-inset-bottom, 0px)); left: 8px; width: max-content; max-width: min(260px, calc(100vw - 16px)); background: var(--star); color: var(--night); font-size: .875rem; font-weight: 400; line-height: 1.5; padding: 8px 14px; border-radius: 12px; z-index: 6; pointer-events: none; opacity: 0; transform: translateY(6px); transition: opacity .25s ease, transform .25s ease; }
-#say.show { opacity: 1; transform: none; }
-@media (max-width: 560px) { #bot { width: 52px; height: 64px; } #say { bottom: calc(80px + env(safe-area-inset-bottom, 0px)); } }
-@media (prefers-reduced-motion: no-preference) {
-  #bot .eye { animation: wink 5s infinite; transform-box: fill-box; transform-origin: center; }
-  @keyframes wink { 0%, 94%, 100% { transform: scaleY(1); } 97% { transform: scaleY(.1); } }
-  #bot .glow { animation: ping 2s ease-in-out infinite; }
-}
-.courses { display: grid; gap: 16px; }
-.course { background: rgba(26, 40, 64, .7); border: 1px solid var(--line); border-radius: 10px; padding: 20px; display: grid; gap: 14px; min-width: 0; }
-.course .ch { display: grid; gap: 2px; }
-.course h4 { margin: 0; font-family: var(--display); font-weight: 400; font-size: 1.375rem; line-height: 1.3; color: var(--star); }
-.thumbs { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 10px; }
-.thumb { padding: 0; background: var(--night); border: 1px solid var(--line); border-radius: 6px; overflow: hidden; cursor: zoom-in; aspect-ratio: 16 / 10; display: block; width: 100%; }
-.thumb:hover { background: var(--night); border-color: var(--gold); }
-.thumb img { width: 100%; height: 100%; object-fit: contain; display: block; }
-#lb { position: fixed; inset: 0; z-index: 20; background: rgba(8, 13, 26, .92); display: grid; place-items: center; padding: max(16px, env(safe-area-inset-top, 0px)) max(16px, env(safe-area-inset-right, 0px)) 16px max(16px, env(safe-area-inset-left, 0px)); }
-#lbi { max-width: 100%; max-height: 90vh; border-radius: 6px; }
-#lbx { position: absolute; top: calc(12px + env(safe-area-inset-top, 0px)); inset-inline-end: 16px; width: 44px; height: 44px; padding: 0; font-size: 1.5rem; background: var(--star); color: var(--night); }
-@media (max-width: 560px) { .thumbs { grid-template-columns: repeat(2, minmax(0, 1fr)); } .thumb:first-child:nth-last-child(3) { grid-column: 1 / -1; } }
-.acts { grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 48px; }
-.acts > div { display: grid; gap: 6px; min-width: 0; }
-.acts h3 { font-size: 1.375rem; color: var(--aqua); }
-@media (max-width: 860px) { .acts { grid-template-columns: minmax(0, 1fr); gap: 24px; } }
-@media (max-width: 860px) {
-  .hero, .project, .two { grid-template-columns: minmax(0, 1fr); }
-  .wins, .skills { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .others { grid-template-columns: minmax(0, 1fr); gap: 16px; }
-}
-@media (max-width: 560px) {
-  #app { gap: 64px; }
-  .top { margin-bottom: -40px; }
-  .wins { margin-top: -24px; }
-  .wins strong { font-size: 1.625rem; }
-  .project, .contact { padding: 24px 20px; }
-  .flow { grid-template-columns: minmax(0, 1fr); }
-  .flow li { border-top: 0; border-inline-start: 2px solid var(--ink); padding: 0 0 16px; padding-inline-start: 16px; }
-  .flow li:last-child { border-inline-start-color: transparent; padding-bottom: 0; }
-  .flow li::before { top: 4px; inset-inline-start: -7px; }
-  .log li { grid-template-columns: minmax(0, 1fr) auto; }
-  .log p { grid-column: 1 / -1; grid-row: 2; }
-  .skills { grid-template-columns: minmax(0, 1fr); gap: 24px; }
-}
-/* --- Refined layout --- */
-#app { gap: 96px; }
-.top { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 4; justify-content: flex-end; margin: 0 0 -72px; padding-block: 14px; background: rgba(15, 26, 46, .82); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
-.top button { background: none; color: var(--star); border: 1px solid var(--line); }
-.top button:hover { background: var(--deep); }
-.hero { grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); align-items: center; padding-top: 24px; }
-.hero > div { gap: 16px; }
-.hero h1 { font-size: clamp(2.5rem, 5.5vw, 4rem); color: var(--gold); }
-.role { color: var(--haze); font-size: 1rem; }
-.tag { font-family: var(--display); font-size: clamp(1.375rem, 2.6vw, 1.875rem); line-height: 1.3; }
-.tag em { font-style: normal; color: var(--gold); }
-.cta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 4px; }
-.btn { display: inline-block; padding: 9px 22px; border-radius: 6px; border: 1px solid var(--gold); color: var(--gold); text-decoration: none; font-weight: 500; font-size: .9375rem; transition: background-color .2s ease, color .2s ease; }
-.btn.main, .btn:hover { background: var(--gold); color: #0D1829; }
-.facts-row { display: flex; flex-wrap: wrap; gap: 12px 40px; margin: 8px 0 0; padding-top: 16px; border-top: 1px solid var(--line); }
-.facts-row dt { font-size: .8125rem; color: var(--haze); }
-.facts-row dd { margin: 0; font-weight: 500; }
-.motto { min-height: 260px; }
-.motto p { font-size: clamp(1.75rem, 3.2vw, 2.5rem); }
-h2 { background: none; -webkit-text-fill-color: currentColor; color: var(--gold); font-size: 2rem; padding-bottom: 12px; border-bottom: 1px solid var(--line); justify-self: stretch; }
-.contact h2 { color: inherit; border: 0; padding: 0; }
-section { gap: 24px; }
-.chip.hot { background: var(--gold); }
-.skills > div h3, .skills > div:nth-child(n) h3 { color: var(--star); }
-.two h2 { font-size: 1.5rem; }
-.stack { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: stretch; }
-.project, .project.gold, .project.pink { grid-template-columns: minmax(0, 1fr); gap: 16px; padding: 24px; box-shadow: none; }
-.project > div:last-child { order: -1; }
-.project h3 { font-size: 2rem; }
-.stage3d canvas { aspect-ratio: 4 / 3; }
-.course { background: rgba(26, 40, 64, .55); }
-.lab { display: grid; }
-#tty { height: 12.5em; }
-.contact { border-radius: 10px; }
-.courses { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
-.course { padding: 0; gap: 0; overflow: hidden; align-content: start; grid-template-rows: auto 1fr; }
-.cover { position: relative; display: block; width: 100%; aspect-ratio: 16 / 10; padding: 0; border: 0; border-bottom: 1px solid var(--line); border-radius: 0; background: var(--night); cursor: zoom-in; overflow: hidden; }
-.cover:hover { background: var(--night); }
-.cover img { width: 100%; height: 100%; object-fit: contain; display: block; transition: transform .3s ease; }
-.cover:hover img { transform: scale(1.03); }
-.count { position: absolute; bottom: 8px; inset-inline-start: 8px; background: rgba(13, 24, 41, .86); color: var(--star); font-size: .75rem; padding: 2px 10px; border-radius: 999px; }
-.ctext { display: grid; gap: 8px; padding: 16px 18px 18px; align-content: start; }
-.ctext h4 { font-size: 1.25rem; margin: 0; font-family: var(--display); font-weight: 400; }
-.ctext p { font-size: .9375rem; line-height: 1.65; color: var(--haze); }
-.ctext .tech { font-size: .8125rem; color: var(--gold); }
-#lb { grid-template-columns: 56px minmax(0, 1fr) 56px; gap: 8px; align-items: center; justify-items: center; direction: ltr; }
-.lbn { width: 44px; height: 44px; padding: 0; font-size: 1.5rem; background: var(--star); color: var(--night); }
-#lbc { position: absolute; bottom: 16px; left: 50%; transform: translateX(-50%); color: var(--star); font-size: .875rem; }
-#lbx { z-index: 1; }
-@media (max-width: 860px) { .courses { grid-template-columns: minmax(0, 1fr); } }
-@media (max-width: 560px) { #lb { grid-template-columns: 44px minmax(0, 1fr) 44px; gap: 4px; padding-inline: 4px; } }
-section { scroll-margin-top: 84px; }
-.top { box-shadow: 0 0 0 100vmax rgba(15, 26, 46, .82); clip-path: inset(0 -100vmax); }
-@media (max-width: 860px) {
-  .stack, .hero { grid-template-columns: minmax(0, 1fr); }
-  .top { position: static; justify-content: flex-start; margin-bottom: -48px; box-shadow: none; clip-path: none; background: none; -webkit-backdrop-filter: none; backdrop-filter: none; }
-  section { scroll-margin-top: 16px; }
-  #app { gap: 72px; }
-  .motto { min-height: 220px; }
-  .acts { gap: 24px; }
-}
+/* Plan: a quiet engineering monograph. Graphite and white, one steel tone, hairline rules, large light type. The single bold thing: a fine schematic that draws itself once beside the name. */
+:root{color-scheme:light dark;
+--bg:light-dark(#FFFFFF,#0E1013);--surf:light-dark(#F3F4F6,#15181D);--ink:light-dark(#14161A,#ECEDEF);--mute:light-dark(#5D626A,#959CA6);
+--line:light-dark(#E2E4E8,#252930);--steel:light-dark(#2F4A6D,#A9BCD6);--panel:#121519;
+--disp:"Noto Kufi Arabic","IBM Plex Sans",Tahoma,sans-serif;--body:"IBM Plex Sans Arabic","IBM Plex Sans","Segoe UI",Tahoma,sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px;scroll-behavior:smooth}
+html{background:var(--bg)}body{margin:0;background:transparent;color:var(--ink);font:300 16.5px/1.8 var(--body);overflow-x:clip;-webkit-font-smoothing:antialiased}
+html[data-lang=ar] .e,html[data-lang=en] .a{display:none!important}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure{margin:0;padding:0}ul,ol{list-style:none}
+h1,h2,h3{font-family:var(--disp);font-weight:300;line-height:1.2;text-wrap:balance}
+b,strong{font-weight:500}a{color:inherit;text-underline-offset:5px;text-decoration-thickness:1px}img{max-width:100%;display:block}[hidden]{display:none!important}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--steel);outline-offset:4px}
+#bg{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+.wrap{max-width:1200px;margin-inline:auto;padding-inline:max(24px,env(safe-area-inset-left,0px))}
+.sec{padding-block:clamp(72px,10vw,128px);border-top:1px solid var(--line)}
+.sh{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.2fr);gap:24px;margin-bottom:clamp(36px,5vw,64px)}
+.sh h2{font-size:clamp(1.75rem,3.4vw,2.5rem)}
+.sh p{color:var(--mute);max-width:56ch;align-self:end}
+@media (max-width:760px){.sh{grid-template-columns:minmax(0,1fr);gap:10px}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.draw{stroke-dashoffset:0!important}.fade{opacity:1!important}}
 </style>
-
 </head>
 <body>
-<div id="aurora" aria-hidden="true"></div>
-<canvas id="sky" aria-hidden="true"></canvas>
-<div id="app" data-lang="ar" dir="rtl" lang="ar">
-  <div class="orbitbar" id="bar"></div>
-  <div id="lb" hidden role="dialog" aria-modal="true" aria-label="Image preview"><button type="button" id="lbx" aria-label="Close">×</button><button type="button" id="lbp" class="lbn" aria-label="Previous image">‹</button><img id="lbi" alt=""><button type="button" id="lbn" class="lbn" aria-label="Next image">›</button><span id="lbc" class="mono"></span></div>
-  <div id="say" role="status"></div>
-  <button id="bot" type="button" aria-label="Robot guide">
-    <svg viewBox="0 0 68 84" aria-hidden="true">
-      <g class="body">
-        <path class="stem" d="M34 16V7"/><circle class="glow" cx="34" cy="6" r="4"/>
-        <rect class="shell" x="14" y="15" width="40" height="28" rx="11"/>
-        <rect class="visor" x="19" y="21" width="30" height="15" rx="7"/>
-        <circle class="eye" cx="27" cy="28.5" r="3.5"/><circle class="eye" cx="41" cy="28.5" r="3.5"/>
-        <rect class="trim" x="30" y="43" width="8" height="4"/>
-        <rect class="shell" x="17" y="47" width="34" height="21" rx="7"/>
-        <rect class="trim" x="28" y="52" width="12" height="9" rx="2"/>
-        <g class="arm"><rect class="trim" x="52" y="47" width="6" height="18" rx="3"/></g>
-        <rect class="trim" x="10" y="48" width="6" height="16" rx="3"/>
-      </g>
-      <g id="w1"><circle class="wheel" cx="24" cy="73" r="8"/><path class="spoke" d="M24 66v14M17 73h14"/></g>
-      <g id="w2"><circle class="wheel" cx="44" cy="73" r="8"/><path class="spoke" d="M44 66v14M37 73h14"/></g>
-    </svg>
-  </button>
-  <header class="top">
-    <nav aria-label="Sections">
-      <a href="#projects"><span class="a">المشاريع</span><span class="e">Projects</span></a>
-      <a href="#log"><span class="a">الإنجازات</span><span class="e">Achievements</span></a>
-      <a href="#skills"><span class="a">المهارات</span><span class="e">Skills</span></a>
-      <a href="#contact"><span class="a">تواصل</span><span class="e">Contact</span></a>
-      <a href="https://dalanazi.github.io/Dana_Alanazi_CV.pdf" target="_blank" rel="noopener"><span class="a">السيرة الذاتية</span><span class="e">CV</span></a>
-      <button id="lang" type="button"><span class="a">English</span><span class="e">العربية</span></button>
-    </nav>
-  </header>
+<canvas id="bg" aria-hidden="true"></canvas>
+<span id="probe" hidden style="color:var(--steel);background:var(--ink)"></span>
 
-  <div class="hero">
-    <div>
-      <h1><span class="a">دانا محمد العنزي</span><span class="e">Dana Mohammad Alanazi</span></h1>
-      <p class="role"><span class="a">طالبة تقنية برمجة وتطوير ويب · الكلية التقنية الرقمية للبنات، الرياض</span><span class="e">Programming &amp; Web Development Student · Digital Technical College for Girls, Riyadh</span></p>
-      <p class="tag"><span class="a">أبني حلولًا تقنية تترك <em>أثرًا</em></span><span class="e">I build tech solutions that leave a <em>mark</em></span></p>
-      <p class="lede a">أجمع بين البرمجة والعتاد لبناء حلول عملية، وتشمل خبرتي إنترنت الأشياء والروبوتات وتطوير الويب والأندرويد وتتبع الأقمار الصناعية. قدتُ فريقين ابتكاريين في 2026، وأسعى للتطور في الأمن السيبراني والذكاء الاصطناعي.</p>
-      <p class="lede e">I combine programming and hardware to build practical solutions, with experience in IoT, robotics, web and Android development, and satellite tracking. I led two innovation teams in 2026 and aim to grow in cybersecurity and AI.</p>
-      <dl class="facts-row">
-        <div><dt><span class="a">المعدل التراكمي</span><span class="e">Cumulative GPA</span></dt><dd class="mono" dir="ltr">4.52 / 5</dd></div>
-      </dl>
-    </div>
-    <div class="motto">
-      <svg id="orbits" viewBox="-210 -150 420 300" aria-hidden="true">
-        <ellipse id="o1" rx="195" ry="62" transform="rotate(-18)"/>
-        <ellipse id="o2" rx="160" ry="118" transform="rotate(24)"/>
-        <g transform="rotate(-18)"><g class="sat"><rect x="-4" y="-4" width="8" height="8"/><rect x="-16" y="-2.5" width="9" height="5"/><rect x="7" y="-2.5" width="9" height="5"/><animateMotion dur="34s" repeatCount="indefinite" rotate="auto" path="M195 0A195 62 0 1 1-195 0A195 62 0 1 1 195 0" /></g></g>
-        <circle class="alt" r="4"><animateMotion dur="26s" repeatCount="indefinite" path="M-110 -116A160 118 24 1 0 110 116A160 118 24 1 0 -110 -116"/></circle>
-      </svg>
-      <p><span class="a">طموحي أبعد من المدار</span><span class="e">My ambition reaches beyond orbit</span></p>
+<style>
+.bar{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 80%,transparent);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
+.bar .wrap{display:flex;align-items:center;gap:28px;height:68px}
+.mark{display:flex;align-items:center;gap:12px;text-decoration:none;margin-inline-end:auto;font-family:var(--disp);font-weight:400;font-size:1rem;white-space:nowrap}
+.mark i{width:30px;height:30px;border:1px solid var(--ink);display:grid;place-items:center;font:500 .75rem "IBM Plex Sans",sans-serif;font-style:normal;letter-spacing:.04em}
+.bar nav{display:flex;gap:26px}
+.bar nav a{text-decoration:none;font-size:.9375rem;color:var(--mute);transition:color .2s}
+.bar nav a:hover,.bar nav a.on{color:var(--ink)}
+.tl{display:flex;gap:10px}
+.tl a,.tl button{min-height:40px;padding:0 16px;display:inline-flex;align-items:center;font-size:.875rem;font-weight:400;text-decoration:none;border:1px solid var(--line);background:none;border-radius:2px;transition:border-color .2s,background-color .2s,color .2s}
+.tl button:hover{border-color:var(--ink)}
+.tl a{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.tl a:hover{background:var(--steel);border-color:var(--steel)}
+@media (max-width:940px){.bar nav{display:none}}
+@media (max-width:430px){.mark span{display:none}}
+</style>
+<header class="bar">
+  <div class="wrap">
+    <a class="mark" href="#top"><i>DA</i><span><span class="a">دانا محمد العنزي</span><span class="e">Dana Mohammad Alanazi</span></span></a>
+    <nav aria-label="Sections">
+      <a href="#work"><span class="a">الأعمال</span><span class="e">Work</span></a>
+      <a href="#awards"><span class="a">الجوائز</span><span class="e">Awards</span></a>
+      <a href="#courses"><span class="a">مشاريع أكاديمية</span><span class="e">Academic projects</span></a>
+      <a href="#expertise"><span class="a">الخبرات</span><span class="e">Expertise</span></a>
+      <a href="#contact"><span class="a">تواصل</span><span class="e">Contact</span></a>
+    </nav>
+    <div class="tl">
+      <button id="lang" type="button"><span class="a">English</span><span class="e">العربية</span></button>
+      <a href="Dana_Alanazi_CV.pdf" target="_blank" rel="noopener"><span class="a">السيرة الذاتية</span><span class="e">CV</span></a>
     </div>
   </div>
+</header>
 
+<style>
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(32px,6vw,88px);align-items:center;min-height:min(calc(100svh - 68px),820px);padding-block:56px}
+.hero .txt{display:grid;gap:28px}
+.kicker{color:var(--mute);font-size:1rem;display:flex;align-items:center;gap:14px}
+.kicker::before{content:"";width:40px;height:1px;background:var(--steel)}
+.hero h1{font-size:clamp(3rem,7.6vw,6.25rem);line-height:1.08;font-weight:300}
+html[lang=en] .hero h1{font-family:"IBM Plex Sans",sans-serif;letter-spacing:-.035em;line-height:1}
+.hero .pos{font-size:clamp(1.125rem,1.7vw,1.3125rem);max-width:40ch;line-height:1.75}
+.go{display:flex;flex-wrap:wrap;gap:14px;margin-top:6px}
+.go a{min-height:50px;padding:0 26px;display:inline-flex;align-items:center;text-decoration:none;font-weight:400;border:1px solid var(--ink);border-radius:2px;transition:background-color .25s,color .25s}
+.go a.p{background:var(--ink);color:var(--bg)}
+.go a:hover{background:var(--steel);border-color:var(--steel);color:#fff}
+.facts{display:flex;flex-wrap:wrap;gap:18px 44px;padding-top:26px;border-top:1px solid var(--line);margin-top:8px}
+.facts div{display:grid;gap:2px}
+.facts dt{font-size:.8125rem;color:var(--mute)}
+.facts dd{font-family:"IBM Plex Sans",sans-serif;font-size:1.375rem;font-weight:300}
+.schem{color:var(--ink)}
+.schem svg{width:100%;height:auto;display:block;overflow:visible}
+.schem .ln{fill:none;stroke:currentColor;stroke-width:1;opacity:.55}
+.schem .st{fill:none;stroke:var(--steel);stroke-width:1.4}
+.schem .pd{fill:var(--bg);stroke:currentColor;stroke-width:1}
+.schem .dot{fill:var(--steel)}
+.schem text{font:300 11px "IBM Plex Sans",sans-serif;fill:var(--mute);letter-spacing:.02em}
+.draw{stroke-dasharray:var(--l);stroke-dashoffset:var(--l);animation:draw 2.6s cubic-bezier(.6,.1,.2,1) forwards;animation-delay:var(--d,0s)}
+@keyframes draw{to{stroke-dashoffset:0}}
+.fade{opacity:0;animation:fade 1.2s ease forwards;animation-delay:var(--d,0s)}
+@keyframes fade{to{opacity:1}}
+.sig{animation:sig 3.2s ease-in-out infinite 3s}
+@keyframes sig{0%,100%{opacity:.25}50%{opacity:1}}
+@media (max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr);min-height:0;padding-block:40px 64px}.schem{max-width:520px}}
+</style>
+<section class="hero" id="top">
+  <div class="wrap">
+    <div class="txt">
+      <p class="kicker fade" style="--d:.1s"><span class="a">مطوّرة برمجيات وأنظمة مدمجة، الرياض</span><span class="e">Software &amp; embedded systems developer, Riyadh</span></p>
+      <h1 class="fade" style="--d:.2s"><span class="a">دانا محمد العنزي</span><span class="e">Dana Mohammad Alanazi</span></h1>
+      <p class="pos fade" style="--d:.35s"><span class="a">أصمّم حلولًا تقنية تجمع البرمجة والعتاد والذكاء الاصطناعي، من أجهزة الإنقاذ إلى أدوات دعم التشخيص الطبي.</span><span class="e">I design technical solutions that bring together software, hardware and AI, from rescue devices to medical diagnosis tools.</span></p>
+      <div class="go fade" style="--d:.5s">
+        <a class="p" href="#work"><span class="a">استعراض الأعمال</span><span class="e">View my work</span></a>
+        <a href="#contact"><span class="a">تواصل معي</span><span class="e">Contact me</span></a>
+      </div>
+      <dl class="facts fade" style="--d:.65s">
+        <div><dt><span class="a">المعدل التراكمي</span><span class="e">Cumulative GPA</span></dt><dd dir="ltr">4.52 / 5</dd></div>
+        <div><dt><span class="a">جوائز ومراكز</span><span class="e">Awards &amp; placings</span></dt><dd>9</dd></div>
+        <div><dt><span class="a">طلب براءة اختراع</span><span class="e">Patent application</span></dt><dd>SAIP</dd></div>
+      </dl>
+    </div>
+    <figure class="schem" aria-hidden="true">
+      <svg viewBox="0 0 520 520" direction="ltr">
+        <g class="ln">
+          <circle class="draw" style="--l:1100;--d:.3s" cx="260" cy="260" r="170"/>
+          <circle class="draw" style="--l:760;--d:.5s" cx="260" cy="260" r="118" stroke-width=".6"/>
+          <ellipse class="draw" style="--l:1400;--d:.7s" cx="260" cy="260" rx="236" ry="84" transform="rotate(-22 260 260)"/>
+          <path class="draw" style="--l:600;--d:1s" d="M40 430 H150 L190 390 H232"/>
+          <path class="draw" style="--l:600;--d:1.1s" d="M480 96 H380 L340 136 H300"/>
+          <path class="draw" style="--l:500;--d:1.2s" d="M480 400 H410 L380 370 V320"/>
+          <path class="draw" style="--l:500;--d:1.3s" d="M40 120 H110 L140 150 V200"/>
+        </g>
+        <g class="fade" style="--d:1.4s">
+          <rect class="pd" x="214" y="214" width="92" height="92"/>
+          <g class="ln"><path d="M228 214v-10M246 214v-10M264 214v-10M282 214v-10M300 214v-10M228 306v10M246 306v10M264 306v10M282 306v10M300 306v10M214 228h-10M214 246h-10M214 264h-10M214 282h-10M214 300h-10M306 228h10M306 246h10M306 264h10M306 282h10M306 300h10"/></g>
+          <text x="236" y="265">ESP32</text>
+          <circle class="pd" cx="40" cy="430" r="4"/><circle class="pd" cx="480" cy="96" r="4"/><circle class="pd" cx="480" cy="400" r="4"/><circle class="pd" cx="40" cy="120" r="4"/>
+          <text x="48" y="112">GPS</text><text x="430" y="86">LoRa</text><text x="420" y="420">MRI / AI</text><text x="48" y="450">VEX</text>
+        </g>
+        <g class="fade" style="--d:2.2s">
+          <path class="st draw" style="--l:300;--d:2.2s" d="M306 230 Q420 150 452 166"/>
+          <rect class="dot" x="444" y="158" width="16" height="16" transform="rotate(-22 452 166)"/>
+          <path class="st sig" d="M470 140a26 26 0 0 1 10 24M478 128a40 40 0 0 1 16 38"/>
+        </g>
+      </svg>
+    </figure>
+  </div>
+</section>
 
-  <section id="log">
-    <h2><span class="a">الإنجازات</span><span class="e">Achievements</span></h2>
-    <ol class="log">
-      <li><time class="mono" dir="ltr">Dec 2026</time><p><span class="a">هاكاثون نبض الابتكار، جامعة المعرفة</span><span class="e">Nabd Al-Ebtikar (Innovation Pulse) Hackathon, Almaarefa University</span><small><span class="a">فاز مشروع MS SmartScan بالميدالية البرونزية في مسار الصحة الرقمية والتشخيص: ذكاء اصطناعي يكشف آفات التصلب المتعدد في صور الرنين المغناطيسي للدماغ.</span><span class="e">MS SmartScan won the Bronze Medal in the Digital Health &amp; Diagnosis track: AI that detects multiple sclerosis lesions in brain MRI scans.</span></small></p><span class="chip hot"><span class="a">الميدالية البرونزية</span><span class="e">Bronze Medal</span></span></li>
-      <li><time class="mono" dir="ltr">Dec 2026</time><p><span class="a">المعرض السعودي للاختراع والابتكار التقني STIEX 2026</span><span class="e">Saudi Technical Invention &amp; Innovation Exhibition (STIEX 2026)</span><small><span class="a">حصل مشروعي "عون" على المركز الثالث في مسار التقنية، وعلى الجائزة الخاصة للاحتضان المقدمة من شركة موطن الحلول (صياغة براءة اختراع).</span><span class="e">My project Aoun won 3rd place in the Technology track, plus the Special Incubation Award from Mawten Al-Hulool (patent drafting).</span></small></p><span class="chip hot"><span class="a">المركز الثالث + جائزة خاصة</span><span class="e">3rd place + Special Award</span></span></li>
-      <li><time class="mono" dir="ltr">Nov 2026</time><p><span class="a">مسابقة ومعرض سيف 2026</span><span class="e">SAIF 2026 Exhibition &amp; Competition</span><small><span class="a">حصل مشروعي "عون" على الميدالية الفضية: جهاز استغاثة يرسل موقع المفقود إلى فريق الإنقاذ في المناطق بلا تغطية، ويؤكد له وصول رسالته.</span><span class="e">My project Aoun won the Silver Medal: a distress device that sends a lost person's location to the rescue team where there is no coverage, and confirms the message was received.</span></small></p><span class="chip hot"><span class="a">الميدالية الفضية</span><span class="e">Silver Medal</span></span></li>
-      <li><time class="mono" dir="ltr">Nov 2026</time><p><span class="a">مهاراثون</span><span class="e">Maharathon</span><small><span class="a">تأهلت مع فريق ميزان | MIZAN للمرحلة الحضورية بفكرة منصة تساعد الأسرة والعاملة يفهمون بعض من أول يوم: تعليمات واضحة بلغة كل طرف، وحقوق ومواعيد معروفة للجميع. بتنظيم مهارة للموارد البشرية.</span><span class="e">Qualified for the in-person stage with Team MIZAN, building a platform that helps families and domestic workers understand each other from day one: clear instructions in each side’s language, with rights and schedules known to all. Organized by Maharah Human Resources.</span></small></p><span class="chip hot"><span class="a">تأهل للمرحلة الحضورية</span><span class="e">In-person stage</span></span></li>
-      <li><time class="mono" dir="ltr">Nov 2026</time><p><span class="a">هاكاثون ريادة AI</span><span class="e">Riyada AI Hackathon</span><small><span class="a">فاز مشروع MS SmartScan في مسار جودة الحياة والاستدامة، ضمن فريق Digital Sight.</span><span class="e">MS SmartScan won the Quality of Life &amp; Sustainability track with Team Digital Sight.</span></small></p><span class="chip hot"><span class="a">المركز الأول</span><span class="e">1st place</span></span></li>
-      <li><time class="mono" dir="ltr">2026</time><p><span class="a">ترشّحت للمنتخب السعودي للروبوت</span><span class="e">Nominated to the Saudi National Robotics Team</span><small><span class="a">كنت عضوة في فريق TVTCR1 الذي نال Tournament Finalists، وترشّحت مع الفريق لتمثيل المملكة في بطولة VEX U 2026 الدولية بسانت لويس.</span><span class="e">As a member of Team TVTCR1, I earned Tournament Finalists and was nominated with the team to represent Saudi Arabia at the VEX U 2026 international championship in St. Louis.</span></small></p><span class="chip hot"><span class="a">Tournament Finalists</span><span class="e">Tournament Finalists</span></span></li>
-      <li><time class="mono" dir="ltr">May 2026</time><p><span class="a">ساتثون 2</span><span class="e">Satthon 2</span><small><span class="a">مسابقة رصد إشارات الأقمار الصناعية، برعاية الجمعية السعودية لهواة اللاسلكي، مع فريق Digital Apollo.</span><span class="e">A satellite signals competition sponsored by the Saudi Amateur Radio Society, with Team Digital Apollo.</span></small></p><span class="chip hot"><span class="a">المركز الثالث</span><span class="e">3rd place</span></span></li>
-      <li><time class="mono" dir="ltr">2025</time><p><span class="a">مسابقة RATK_2025</span><span class="e">RATK_2025 Competition</span><small><span class="a">مسابقة في الروبوت والذكاء الاصطناعي.</span><span class="e">A robotics and AI competition.</span></small></p><span class="chip hot"><span class="a">جائزة التميز</span><span class="e">Excellence Award</span></span></li>
-      <li><time class="mono" dir="ltr">Feb 2026</time><p><span class="a">بطولة VEX الوطنية للروبوتات، فئة الجامعات</span><span class="e">National VEX Robotics Championship, University Category</span><small><span class="a">فزت مع فريق TVTCR1 في البطولة بتنظيم الاتحاد السعودي للروبوت والرياضات اللاسلكية، بجامعة الأميرة نورة.</span><span class="e">Won with Team TVTCR1 at the championship organized by the Saudi Federation for Robotics at PNU.</span></small></p><span class="chip hot"><span class="a">جائزة البناء</span><span class="e">Build Award</span></span></li>
-      <li><time class="mono" dir="ltr">Oct 2026</time><p><span class="a">هيلثون 2026</span><span class="e">Healthon 2026</span><small><span class="a">قُبل مشروع MS SmartScan وعُرض أمام لجنة التحكيم، في المدينة الطبية الجامعية بجامعة الملك سعود.</span><span class="e">MS SmartScan was accepted and pitched to the judges at KSU Medical City.</span></small></p><span class="chip hot"><span class="a">قبول وعرض</span><span class="e">Accepted</span></span></li>
-      <li><time class="mono" dir="ltr">May 2026</time><p><span class="a">مسابقة RoboRAVE</span><span class="e">RoboRAVE Competition</span><small><span class="a">مسابقة روبوتات مع الاتحاد السعودي للروبوتات و AI Arena.</span><span class="e">A robotics competition with the Saudi Federation for Robotics and AI Arena.</span></small></p><span class="chip"><span class="a">مشاركة</span><span class="e">Participant</span></span></li>
-    </ol>
-  </section>
-
-  <section id="projects">
-    <h2><span class="a">المشاريع الرئيسية</span><span class="e">Featured projects</span></h2>
-    <div class="stack">
-      <article class="project gold">
-        <div>
+<style>
+.proj{display:grid;gap:clamp(56px,8vw,104px)}
+.pj{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.pj:nth-child(even) .vis{order:2}
+.vis{background:var(--panel);border-radius:2px;padding:clamp(12px,2vw,24px);position:relative}
+.stage3d{display:grid;gap:6px}
+.stage3d canvas{width:100%;aspect-ratio:5/4;display:block;cursor:grab;touch-action:pan-y}
+.stage3d canvas:active{cursor:grabbing}
+.stage3d p{font-size:.75rem;color:#8C939C;text-align:center;font-weight:300}
+.shot{width:100%;border-radius:2px}
+.pd2{display:grid;gap:22px}
+.pd2 .no{font:300 .875rem "IBM Plex Sans",sans-serif;color:var(--steel)}
+.pd2 h3{font-size:clamp(2rem,4vw,3rem)}
+.pd2>p{font-size:1.0625rem;max-width:52ch}
+.spec{display:grid;border-top:1px solid var(--line)}
+.spec div{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:16px;padding-block:13px;border-bottom:1px solid var(--line);font-size:.9375rem}
+.spec dt{color:var(--mute)}
+.spec dd li{line-height:1.6}
+.spec dd li+li{margin-top:4px}
+@media (max-width:860px){.pj{grid-template-columns:minmax(0,1fr)}.pj:nth-child(even) .vis{order:0}}
+@media (max-width:460px){.spec div{grid-template-columns:minmax(0,1fr);gap:2px}}
+</style>
+<section class="sec" id="work">
+  <div class="wrap">
+    <div class="sh">
+      <h2><span class="a">أعمال مختارة</span><span class="e">Selected work</span></h2>
+      <p><span class="a">مشروعان قدتُهما في 2026 من الفكرة إلى النموذج العامل، وحصدا جوائز في معارض وهاكاثونات وطنية.</span><span class="e">Two projects I led in 2026 from idea to working prototype, recognised at national exhibitions and hackathons.</span></p>
+    </div>
+    <div class="proj">
+      <article class="pj">
+        <div class="vis">
+          <div class="stage3d"><canvas id="aoun3d" role="img" aria-label="Rotating 3D model of the two Aoun devices"></canvas><p><span class="a">مجسم توضيحي، اسحب لتدويره</span><span class="e">Illustrative model, drag to rotate</span></p></div>
+        </div>
+        <div class="pd2">
+          <p class="no" dir="ltr">Embedded / 2026</p>
           <h3><span class="a">جهاز عون</span><span class="e">Aoun</span></h3>
-          <p class="meta"><span class="a">قائدة الفريق · 2026 · مشروع التخرج</span><span class="e">Team leader · 2026 · Graduation project</span></p>
-          <ul class="tags">
-            <li><span class="a">الميدالية الفضية في سيف 2026</span><span class="e">Silver Medal, SAIF 2026</span></li>
-            <li><span class="a">المركز الثالث والجائزة الخاصة للاحتضان في STIEX 2026</span><span class="e">3rd place &amp; Special Incubation Award, STIEX 2026</span></li>
-            <li><span class="a">طلب براءة اختراع مقدَّم (SAIP)</span><span class="e">Patent application filed (SAIP)</span></li>
-          </ul>
-          <p class="a">جهاز استغاثة يوصل موقع المفقود إلى فريق الإنقاذ في المناطق التي لا تغطيها شبكات الاتصال.</p>
-          <p class="e">A distress device that sends a lost person's location to the rescue team in areas without network coverage.</p>
-        </div>
-        <div>
-          <div class="stage3d" data-model>
-            <canvas id="aoun3d" role="img" aria-label="Rotating 3D model of the two Aoun devices"></canvas>
-            <p><span class="a">مجسم توضيحي · اسحب لتدويره</span><span class="e">Illustrative model · Drag to rotate</span></p>
-          </div>
+          <p><span class="a">جهاز استغاثة يوصل موقع المفقود إلى فريق الإنقاذ في المناطق التي لا تغطيها شبكات الاتصال، ويؤكد له وصول رسالته.</span><span class="e">A distress device that sends a lost person's location to the rescue team in areas without network coverage, and confirms the message was received.</span></p>
+          <dl class="spec">
+            <div><dt><span class="a">الدور</span><span class="e">Role</span></dt><dd><span class="a">قائدة الفريق، صاحبة الفكرة والمبرمجة</span><span class="e">Team leader, idea owner and programmer</span></dd></div>
+            <div><dt><span class="a">السياق</span><span class="e">Context</span></dt><dd><span class="a">مشروع التخرج</span><span class="e">Graduation project</span></dd></div>
+            <div><dt><span class="a">التقدير</span><span class="e">Recognition</span></dt><dd><ul><li><span class="a">الميدالية الفضية، سيف 2026</span><span class="e">Silver Medal, SAIF 2026</span></li><li><span class="a">المركز الثالث والجائزة الخاصة للاحتضان، STIEX 2026</span><span class="e">3rd place and Special Incubation Award, STIEX 2026</span></li><li><span class="a">طلب براءة اختراع مقدَّم إلى SAIP</span><span class="e">Patent application filed with SAIP</span></li></ul></dd></div>
+          </dl>
         </div>
       </article>
-      <article class="project pink">
-        <div>
+      <article class="pj">
+        <div class="vis">
+          <div class="stage3d"><canvas id="brain3d" role="img" aria-label="Rotating 3D model of the brain-shaped MS SmartScan device"></canvas><p><span class="a">مجسم توضيحي، اسحب لتدويره</span><span class="e">Illustrative model, drag to rotate</span></p></div>
+          <img class="shot" id="brainfb" hidden src="smartscan.jpg" alt="Brain-shaped MS SmartScan device showing lesions marked on an MRI slice">
+        </div>
+        <div class="pd2">
+          <p class="no" dir="ltr">AI / Medical imaging / 2026</p>
           <h3>MS SmartScan</h3>
-          <p class="meta"><span class="a">المتحدثة الرسمية للفريق · قائدة الفريق في هيلثون 2026 · فريق Digital Sight</span><span class="e">Official spokesperson · Team leader at Healthon 2026 · Team Digital Sight</span></p>
-          <ul class="tags">
-            <li><span class="a">المركز الأول في هاكاثون ريادة AI</span><span class="e">1st place, Riyada AI Hackathon</span></li>
-            <li><span class="a">الميدالية البرونزية في هاكاثون نبض الابتكار</span><span class="e">Bronze Medal, Nabd Al-Ebtikar Hackathon</span></li>
-          </ul>
-          <p class="a">جهاز لدعم قرار أخصائيي الأشعة، يكتشف الآفات في صور الرنين المغناطيسي بالذكاء الاصطناعي.</p>
-          <p class="e">A decision-support device that uses AI to help radiologists detect lesions in MRI scans.</p>
-        </div>
-        <div>
-          <div class="stage3d" data-model>
-            <canvas id="brain3d" role="img" aria-label="Rotating 3D model of the brain-shaped MS SmartScan device"></canvas>
-            <p><span class="a">مجسم توضيحي · اسحب لتدويره</span><span class="e">Illustrative model · Drag to rotate</span></p>
-          </div>
-          <img class="shot" id="brainfb" hidden src="smartscan.jpg" alt="Pink brain-shaped MS SmartScan device showing lesions marked on an MRI slice">
+          <p><span class="a">جهاز لدعم قرار أخصائيي الأشعة، يكتشف آفات التصلب المتعدد في صور الرنين المغناطيسي للدماغ بالذكاء الاصطناعي.</span><span class="e">A decision-support device that uses AI to help radiologists detect multiple sclerosis lesions in brain MRI scans.</span></p>
+          <dl class="spec">
+            <div><dt><span class="a">الدور</span><span class="e">Role</span></dt><dd><span class="a">المتحدثة الرسمية للفريق، وقائدة الفريق في هيلثون 2026</span><span class="e">Official spokesperson; team leader at Healthon 2026</span></dd></div>
+            <div><dt><span class="a">الفريق</span><span class="e">Team</span></dt><dd>Digital Sight</dd></div>
+            <div><dt><span class="a">التقدير</span><span class="e">Recognition</span></dt><dd><ul><li><span class="a">المركز الأول، هاكاثون ريادة AI</span><span class="e">1st place, Riyada AI Hackathon</span></li><li><span class="a">الميدالية البرونزية، هاكاثون نبض الابتكار</span><span class="e">Bronze Medal, Nabd Al-Ebtikar Hackathon</span></li><li><span class="a">قُبل وعُرض أمام لجنة التحكيم، هيلثون 2026</span><span class="e">Accepted and pitched to the judges, Healthon 2026</span></li></ul></dd></div>
+          </dl>
         </div>
       </article>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section id="courses">
-    <h2><span class="a">مشاريع المواد الدراسية</span><span class="e">Course projects</span></h2>
-<div class="courses">
+<style>
+#awards{background:color-mix(in srgb,var(--surf) 72%,transparent)}
+.yr{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.2fr);gap:24px}
+.yr+.yr{margin-top:48px}
+.yr h3{font-family:"IBM Plex Sans",sans-serif;font-size:clamp(2.5rem,5vw,4rem);font-weight:300;color:var(--steel);line-height:1}
+.rec li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 28px;padding-block:20px;border-top:1px solid var(--line)}
+.rec li:last-child{border-bottom:1px solid var(--line)}
+.rec h4{font-family:var(--body);font-weight:500;font-size:1.0625rem;line-height:1.5;margin:0}
+.rec p{grid-column:1;color:var(--mute);font-size:.9375rem;line-height:1.7;max-width:62ch}
+.rec .r{grid-column:2;grid-row:1/3;text-align:end;font-size:.9375rem;white-space:nowrap}
+.rec .r small{display:block;color:var(--mute);font-size:.8125rem}
+@media (max-width:760px){.yr{grid-template-columns:minmax(0,1fr)}.rec li{grid-template-columns:minmax(0,1fr)}.rec .r{grid-column:1;grid-row:auto;text-align:start;white-space:normal;color:var(--steel)}}
+</style>
+<section class="sec" id="awards">
+  <div class="wrap">
+    <div class="sh">
+      <h2><span class="a">الجوائز والمشاركات</span><span class="e">Awards &amp; competitions</span></h2>
+      <p><span class="a">سجلّ المسابقات والمعارض والهاكاثونات، من الأحدث إلى الأقدم.</span><span class="e">A record of competitions, exhibitions and hackathons, newest first.</span></p>
+    </div>
+    <div class="yr">
+      <h3>2026</h3>
+      <ul class="rec">
+        <li><h4><span class="a">هاكاثون نبض الابتكار، جامعة المعرفة</span><span class="e">Nabd Al-Ebtikar Hackathon, Almaarefa University</span></h4><p><span class="a">MS SmartScan في مسار الصحة الرقمية والتشخيص.</span><span class="e">MS SmartScan, Digital Health &amp; Diagnosis track.</span></p><span class="r"><span class="a">الميدالية البرونزية</span><span class="e">Bronze Medal</span><small dir="ltr">Dec 2026</small></span></li>
+        <li><h4><span class="a">المعرض السعودي للاختراع والابتكار التقني STIEX 2026</span><span class="e">Saudi Technical Invention &amp; Innovation Exhibition, STIEX 2026</span></h4><p><span class="a">جهاز عون في مسار التقنية، مع الجائزة الخاصة للاحتضان من شركة موطن الحلول (صياغة براءة اختراع).</span><span class="e">Aoun, Technology track, plus the Special Incubation Award from Mawten Al-Hulool (patent drafting).</span></p><span class="r"><span class="a">المركز الثالث وجائزة خاصة</span><span class="e">3rd place + Special Award</span><small dir="ltr">Dec 2026</small></span></li>
+        <li><h4><span class="a">مسابقة ومعرض سيف 2026</span><span class="e">SAIF 2026 Exhibition &amp; Competition</span></h4><p><span class="a">جهاز عون للاستغاثة في المناطق التي لا تغطيها شبكات الاتصال.</span><span class="e">Aoun, a distress device for areas without network coverage.</span></p><span class="r"><span class="a">الميدالية الفضية</span><span class="e">Silver Medal</span><small dir="ltr">Nov 2026</small></span></li>
+        <li><h4><span class="a">هاكاثون ريادة AI</span><span class="e">Riyada AI Hackathon</span></h4><p><span class="a">MS SmartScan في مسار جودة الحياة والاستدامة، ضمن فريق Digital Sight.</span><span class="e">MS SmartScan, Quality of Life &amp; Sustainability track, with Team Digital Sight.</span></p><span class="r"><span class="a">المركز الأول</span><span class="e">1st place</span><small dir="ltr">Nov 2026</small></span></li>
+        <li><h4><span class="a">مهاراثون، تنظيم مهارة للموارد البشرية</span><span class="e">Maharathon, organized by Maharah Human Resources</span></h4><p><span class="a">مع فريق ميزان | MIZAN، بفكرة منصة تساعد الأسرة والعاملة يفهمون بعض من أول يوم: تعليمات واضحة بلغة كل طرف، وحقوق ومواعيد معروفة للجميع.</span><span class="e">With Team MIZAN, building a platform that helps families and domestic workers understand each other from day one, with clear instructions in each side's language.</span></p><span class="r"><span class="a">التأهل للمرحلة الحضورية</span><span class="e">Qualified, in-person stage</span><small dir="ltr">Nov 2026</small></span></li>
+        <li><h4><span class="a">هيلثون 2026، المدينة الطبية الجامعية بجامعة الملك سعود</span><span class="e">Healthon 2026, KSU Medical City</span></h4><p><span class="a">قُبل مشروع MS SmartScan وعُرض أمام لجنة التحكيم.</span><span class="e">MS SmartScan was accepted and pitched to the judges.</span></p><span class="r"><span class="a">قبول وعرض</span><span class="e">Accepted &amp; pitched</span><small dir="ltr">Oct 2026</small></span></li>
+        <li><h4><span class="a">ساتثون 2</span><span class="e">Satthon 2</span></h4><p><span class="a">مسابقة رصد إشارات الأقمار الصناعية برعاية الجمعية السعودية لهواة اللاسلكي، مع فريق Digital Apollo.</span><span class="e">A satellite signals competition sponsored by the Saudi Amateur Radio Society, with Team Digital Apollo.</span></p><span class="r"><span class="a">المركز الثالث</span><span class="e">3rd place</span><small dir="ltr">May 2026</small></span></li>
+        <li><h4><span class="a">مسابقة RoboRAVE</span><span class="e">RoboRAVE Competition</span></h4><p><span class="a">مسابقة روبوتات مع الاتحاد السعودي للروبوتات و AI Arena.</span><span class="e">A robotics competition with the Saudi Federation for Robotics and AI Arena.</span></p><span class="r"><span class="a">مشاركة</span><span class="e">Participant</span><small dir="ltr">May 2026</small></span></li>
+        <li><h4><span class="a">الترشّح للمنتخب السعودي للروبوت</span><span class="e">Nominated to the Saudi National Robotics Team</span></h4><p><span class="a">عضوة في فريق TVTCR1 الذي نال Tournament Finalists، وترشّحت مع الفريق لتمثيل المملكة في بطولة VEX U 2026 الدولية بسانت لويس.</span><span class="e">As a member of Team TVTCR1, earned Tournament Finalists and was nominated with the team to represent Saudi Arabia at VEX U 2026 in St. Louis.</span></p><span class="r">Tournament Finalists<small dir="ltr">2026</small></span></li>
+        <li><h4><span class="a">بطولة VEX الوطنية للروبوتات، فئة الجامعات</span><span class="e">National VEX Robotics Championship, University Category</span></h4><p><span class="a">مع فريق TVTCR1، بتنظيم الاتحاد السعودي للروبوت والرياضات اللاسلكية في جامعة الأميرة نورة.</span><span class="e">With Team TVTCR1, organized by the Saudi Federation for Robotics at PNU.</span></p><span class="r"><span class="a">جائزة البناء</span><span class="e">Build Award</span><small dir="ltr">Feb 2026</small></span></li>
+      </ul>
+    </div>
+    <div class="yr">
+      <h3>2025</h3>
+      <ul class="rec">
+        <li><h4><span class="a">مسابقة RATK_2025</span><span class="e">RATK_2025 Competition</span></h4><p><span class="a">مسابقة في الروبوت والذكاء الاصطناعي.</span><span class="e">A robotics and AI competition.</span></p><span class="r"><span class="a">جائزة التميز</span><span class="e">Excellence Award</span><small>2025</small></span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<style>
+.courses{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px)}
+.course{display:grid;gap:18px;align-content:start}
+.cover{position:relative;display:block;width:100%;aspect-ratio:4/3;padding:0;border:1px solid var(--line);border-radius:2px;background:var(--surf);overflow:hidden;cursor:zoom-in}
+.cover img{width:100%;height:100%;object-fit:cover;object-position:top;transition:transform .6s ease}
+.cover:hover img{transform:scale(1.03)}
+.count{position:absolute;bottom:10px;inset-inline-start:10px;background:rgba(14,16,19,.8);color:#fff;font-size:.75rem;padding:2px 10px}
+.course h3{font-size:1.25rem;font-weight:400}
+.course p{color:var(--mute);font-size:.9375rem;line-height:1.75}
+.course .t{font-size:.8125rem;color:var(--steel)}
+@media (max-width:900px){.courses{grid-template-columns:minmax(0,1fr)}}
+#lb{position:fixed;inset:0;z-index:50;background:rgba(8,9,11,.95);display:grid;grid-template-columns:56px minmax(0,1fr) 56px;gap:8px;align-items:center;justify-items:center;direction:ltr;padding:max(16px,env(safe-area-inset-top,0px)) 12px 48px}
+#lbi{max-width:100%;max-height:84vh}
+#lb button{width:46px;height:46px;border:1px solid rgba(255,255,255,.4);background:none;color:#fff;font-size:1.4rem;line-height:1;border-radius:2px}
+#lb button:hover{background:#fff;color:#111}
+#lbx{position:absolute;top:calc(14px + env(safe-area-inset-top,0px));right:14px}
+#lbc{position:absolute;bottom:16px;left:50%;transform:translateX(-50%);color:#ccc;font:300 .875rem "IBM Plex Sans",sans-serif}
+@media (max-width:560px){#lb{grid-template-columns:42px minmax(0,1fr) 42px;gap:4px;padding-inline:4px}#lb .nv{width:40px;height:40px}}
+</style>
+<section class="sec" id="courses">
+  <div class="wrap">
+    <div class="sh">
+      <h2><span class="a">مشاريع أكاديمية</span><span class="e">Academic projects</span></h2>
+      <p><span class="a">أنظمة ومنصات بنيتها خلال دراستي. اضغط على الصورة لتصفّح الشاشات.</span><span class="e">Systems and platforms built during my studies. Select an image to browse the screens.</span></p>
+    </div>
+    <div class="courses">
       <article class="course">
-        <button type="button" class="cover" data-g="doc-hero,doc-steps,doc-features,doc-users" aria-label="Authentic Doc screens"><img src="gal/doc-hero.jpg" alt="Authentic Doc screens" loading="lazy"><span class="count"><span class="a">4 صور</span><span class="e">4 images</span></span></button>
-        <div class="ctext">
-          <h4><span class="a">Authentic Doc</span><span class="e">Authentic Doc</span></h4>
-          <p><span class="a">منصة لتوثيق الشهادات الأكاديمية: تُصدرها الجامعة رقميًا، وتُسجَّل بصمتها على البلوكتشين، ويتحقق منها أصحاب العمل فورًا.</span><span class="e">A platform for certifying academic credentials: issued digitally, fingerprinted on the blockchain, and verified instantly by employers.</span></p>
-          <p class="tech"><span class="a">البلوكتشين · التوثيق الرقمي</span><span class="e">Blockchain · Digital verification</span></p>
-        </div>
+        <button type="button" class="cover" data-g="doc-hero,doc-steps,doc-features,doc-users" aria-label="Authentic Doc screens"><img src="gal/doc-hero.jpg" alt="Authentic Doc home screen" loading="lazy"><span class="count"><span class="a">4 صور</span><span class="e">4 images</span></span></button>
+        <h3>Authentic Doc</h3>
+        <p><span class="a">منصة لتوثيق الشهادات الأكاديمية: تُصدرها الجامعة رقميًا، وتُسجَّل بصمتها على البلوكتشين، ويتحقق منها أصحاب العمل فورًا.</span><span class="e">A platform for certifying academic credentials: issued digitally, fingerprinted on the blockchain, and verified instantly by employers.</span></p>
+        <p class="t"><span class="a">البلوكتشين، التوثيق الرقمي</span><span class="e">Blockchain, digital verification</span></p>
       </article>
       <article class="course">
-        <button type="button" class="cover" data-g="irth-dashboard,irth-login,irth-vault,irth-requests" aria-label="Irth platform screens"><img src="gal/irth-dashboard.jpg" alt="Irth platform screens" loading="lazy"><span class="count"><span class="a">4 صور</span><span class="e">4 images</span></span></button>
-        <div class="ctext">
-          <h4><span class="a">منصة إرث</span><span class="e">Irth Platform</span></h4>
-          <p><span class="a">نموذج تصميم لمنصة تحفظ حسابات المستخدم ووثائقه في خزنة رقمية، وتنقلها إلى ورثته بعد التحقق من الوفاة والهوية.</span><span class="e">A design prototype that keeps a user's accounts and documents in a digital vault and passes them to heirs after verification.</span></p>
-          <p class="tech"><span class="a">نموذج أولي · تصميم الواجهات</span><span class="e">Prototype · UI design</span></p>
-        </div>
+        <button type="button" class="cover" data-g="irth-dashboard,irth-login,irth-vault,irth-requests" aria-label="Irth platform screens"><img src="gal/irth-dashboard.jpg" alt="Irth platform dashboard" loading="lazy"><span class="count"><span class="a">4 صور</span><span class="e">4 images</span></span></button>
+        <h3><span class="a">منصة إرث</span><span class="e">Irth Platform</span></h3>
+        <p><span class="a">نموذج تصميم لمنصة تحفظ حسابات المستخدم ووثائقه في خزنة رقمية، وتنقلها إلى ورثته بعد التحقق من الوفاة والهوية.</span><span class="e">A design prototype that keeps a user's accounts and documents in a digital vault and passes them to heirs after verification.</span></p>
+        <p class="t"><span class="a">نموذج أولي، تصميم الواجهات</span><span class="e">Prototype, UI design</span></p>
       </article>
       <article class="course">
-        <button type="button" class="cover" data-g="php-home,php-login,php-edit,php-search" aria-label="Trainee registration system screens"><img src="gal/php-home.jpg" alt="Trainee registration system screens" loading="lazy"><span class="count"><span class="a">4 صور</span><span class="e">4 images</span></span></button>
-        <div class="ctext">
-          <h4><span class="a">نظام تسجيل المتدربين</span><span class="e">Trainee Registration System</span></h4>
-          <p><span class="a">نظام لإدارة بيانات المتدربين يتيح للمسؤول تسجيل الدخول، والإضافة، والتعديل، والحذف، والبحث.</span><span class="e">A trainee records system that lets an admin sign in, then add, edit, delete, and search records.</span></p>
-          <p class="tech"><span class="a">PHP · قواعد البيانات</span><span class="e">PHP · Databases</span></p>
-        </div>
+        <button type="button" class="cover" data-g="php-home,php-login,php-edit,php-search" aria-label="Trainee registration system screens"><img src="gal/php-home.jpg" alt="Trainee registration system home screen" loading="lazy"><span class="count"><span class="a">4 صور</span><span class="e">4 images</span></span></button>
+        <h3><span class="a">نظام تسجيل المتدربين</span><span class="e">Trainee Registration System</span></h3>
+        <p><span class="a">نظام لإدارة بيانات المتدربين يتيح للمسؤول تسجيل الدخول، والإضافة، والتعديل، والحذف، والبحث.</span><span class="e">A trainee records system that lets an admin sign in, then add, edit, delete, and search records.</span></p>
+        <p class="t"><span class="a">PHP، قواعد البيانات</span><span class="e">PHP, databases</span></p>
       </article>
     </div>
-  </section>
+  </div>
+  <div id="lb" hidden role="dialog" aria-modal="true" aria-label="Image preview"><button type="button" id="lbx" aria-label="Close">×</button><button type="button" id="lbp" class="nv" aria-label="Previous image">‹</button><img id="lbi" alt=""><button type="button" id="lbn" class="nv" aria-label="Next image">›</button><span id="lbc"></span></div>
+</section>
 
-  <section id="skills">
-    <h2><span class="a">المهارات</span><span class="e">Skills</span></h2>
-    <div class="skills">
+<style>
+.ex{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--ink)}
+.ex div{padding:28px 24px 8px 0;display:grid;gap:14px;align-content:start}
+html[dir=rtl] .ex div{padding:28px 0 8px 24px}
+.ex div+div{border-inline-start:1px solid var(--line);padding-inline-start:24px}
+.ex h3{font-size:1.125rem;font-weight:400}
+.ex li{color:var(--mute);font-size:.9375rem;line-height:1.9}
+.cred{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(32px,6vw,80px);margin-top:clamp(56px,8vw,96px)}
+.cred h3{font-size:1.25rem;font-weight:400;padding-bottom:16px;border-bottom:1px solid var(--ink)}
+.rows li{display:grid;gap:2px;padding-block:15px;border-bottom:1px solid var(--line);font-weight:400}
+.rows small{color:var(--mute);font-size:.875rem;font-weight:300}
+.more{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(32px,6vw,80px);margin-top:48px}
+.more h3{font-size:1.0625rem;font-weight:400;margin-bottom:8px}
+.more p{color:var(--mute)}
+@media (max-width:900px){.ex{grid-template-columns:repeat(2,minmax(0,1fr))}.ex div:nth-child(3){border-inline-start:0;padding-inline-start:0}.ex div:nth-child(n+3){border-top:1px solid var(--line)}}
+@media (max-width:620px){.ex,.cred,.more{grid-template-columns:minmax(0,1fr)}.ex div,.ex div+div,html[dir=rtl] .ex div{border-inline-start:0;padding-inline:0;border-top:1px solid var(--line)}.ex div:first-child{border-top:0}}
+</style>
+<section class="sec" id="expertise">
+  <div class="wrap">
+    <div class="sh">
+      <h2><span class="a">الخبرات</span><span class="e">Expertise</span></h2>
+      <p><span class="a">من لوحات الدوائر إلى الشيفرة إلى قيادة الفريق.</span><span class="e">From circuit boards to code to leading the team.</span></p>
+    </div>
+    <div class="ex">
       <div><h3><span class="a">العتاد وإنترنت الأشياء</span><span class="e">Hardware &amp; IoT</span></h3><ul><li>Arduino / ESP32</li><li>LoRa, GPS</li><li><span class="a">الروبوتات</span><span class="e">Robotics</span></li><li><span class="a">تتبع الأقمار الصناعية</span><span class="e">Satellite tracking</span></li><li><span class="a">تشغيل محطة رصد الأقمار</span><span class="e">Satellite monitoring station operations</span></li></ul></div>
       <div><h3><span class="a">البرمجيات</span><span class="e">Software</span></h3><ul><li>Android Studio</li><li>PHP &amp; Web</li><li>Git / GitHub</li><li>PL/SQL</li></ul></div>
       <div><h3><span class="a">الشبكات والأمن</span><span class="e">Networks &amp; security</span></h3><ul><li><span class="a">أساسيات الشبكات والأمن</span><span class="e">Networking &amp; security basics</span></li><li><span class="a">تحليل أمن الشبكات</span><span class="e">Network security analysis</span></li></ul></div>
-      <div><h3><span class="a">القيادة والعمل</span><span class="e">Leadership</span></h3><ul><li><span class="a">التعلم السريع</span><span class="e">Fast learning</span></li><li><span class="a">العمل والإنجاز تحت الضغط</span><span class="e">Delivering under pressure</span></li><li><span class="a">قيادة الفرق</span><span class="e">Team leadership</span></li><li><span class="a">العرض والإلقاء</span><span class="e">Pitching &amp; presenting</span></li><li><span class="a">إدارة المشاريع</span><span class="e">Project management</span></li><li><span class="a">الإشراف على مشاريع الطلاب</span><span class="e">Supervising student projects</span></li></ul></div>
+      <div><h3><span class="a">القيادة</span><span class="e">Leadership</span></h3><ul><li><span class="a">قيادة الفرق</span><span class="e">Team leadership</span></li><li><span class="a">العرض والإلقاء</span><span class="e">Pitching &amp; presenting</span></li><li><span class="a">إدارة المشاريع</span><span class="e">Project management</span></li><li><span class="a">الإشراف على مشاريع الطلاب</span><span class="e">Supervising student projects</span></li></ul></div>
     </div>
-  </section>
-
-  <div class="lab">
-    <div class="term" dir="ltr" lang="en">
-      <div class="bar"><i style="background:var(--coral)"></i><i style="background:var(--gold)"></i><i style="background:var(--ok)"></i><span>dana@riyadh: ~</span></div>
-      <div id="tty"><div class="c">whoami</div><div class="o">dana_alanazi # programmer, maker, robotics</div><div class="c">./aoun --send SOS --no-network</div><div class="o">[ok] signal delivered</div><div class="c">python detect.py --scan mri</div><div class="o">[ok] lesions marked</div><div class="c">sudo learn cybersecurity</div><div class="w">[..] in progress</div><div class="c">echo $NEXT</div><div class="o">co-op training, starting Jan 2027</div></div>
-      <form id="cmd" autocomplete="off"><label for="cmdin">$</label><input id="cmdin" type="text" spellcheck="false" autocapitalize="off" placeholder="type a command, e.g. help" aria-label="Terminal command"></form>
-      <div class="hints"><button type="button">help</button><button type="button">whoami</button><button type="button">skills</button><button type="button">projects</button><button type="button">awards</button><button type="button">contact</button></div>
+    <div class="cred">
+      <div>
+        <h3><span class="a">الشهادات والتدريب</span><span class="e">Certificates &amp; training</span></h3>
+        <ul class="rows">
+          <li><span class="a">أساسيات أمن الشبكات وتحليلها</span><span class="e">Network Security &amp; Analysis Fundamentals</span><small><span class="a">نادي طويق، جامعة الأمير سطام، أكتوبر 2026</span><span class="e">Tuwaiq Club, PSAU, Oct 2026</span></small></li>
+          <li><span class="a">برمجة قواعد البيانات بلغة PL/SQL</span><span class="e">Database Programming with PL/SQL</span><small><span class="a">أكاديمية Oracle، مايو 2026</span><span class="e">Oracle Academy, May 2026</span></small></li>
+          <li><span class="a">أساسيات مسابقات VEX العالمية</span><span class="e">Fundamentals of Global VEX Competitions</span><small><span class="a">الكلية التقنية الرقمية، أكتوبر 2025</span><span class="e">Digital Technical College, Oct 2025</span></small></li>
+          <li>IT Essentials (ITE 7.01)<small><span class="a">أكاديمية Cisco للشبكات</span><span class="e">Cisco Networking Academy</span></small></li>
+        </ul>
+      </div>
+      <div>
+        <h3><span class="a">القيادة والتطوع</span><span class="e">Leadership &amp; volunteering</span></h3>
+        <ul class="rows">
+          <li><span class="a">نظّمت زيارة لـ 33 طالبة إلى منارة الرياض</span><span class="e">Organized a visit for 33 students to Manarat Al-Riyadh</span><small><span class="a">لاستلهام أفكار مشاريع التخرج، أكتوبر 2026</span><span class="e">To inspire graduation project ideas, Oct 2026</span></small></li>
+          <li><span class="a">مدرّبة ورشة «تعلم برمجة الروبوت»</span><span class="e">Workshop instructor, “Learn Robot Programming”</span><small><span class="a">الكلية التقنية الرقمية</span><span class="e">Digital Technical College</span></small></li>
+          <li><span class="a">21 ساعة تطوع موثقة</span><span class="e">21 certified volunteer hours</span><small><span class="a">المنصة الوطنية للعمل التطوعي</span><span class="e">National Volunteering Platform</span></small></li>
+          <li><span class="a">يوم اليتيم العربي</span><span class="e">Arab Orphan Day</span><small><span class="a">جمعية تكامل الصحية، مارس 2025، 16 ساعة</span><span class="e">Health Integration Association, Mar 2025, 16 hours</span></small></li>
+          <li><span class="a">تنظيم لقاء تقنية المستجدات</span><span class="e">Organizing the new students meeting</span><small><span class="a">الكلية التقنية الرقمية، فبراير 2026، 5 ساعات</span><span class="e">Digital Technical College, Feb 2026, 5 hours</span></small></li>
+        </ul>
+      </div>
+    </div>
+    <div class="more">
+      <div><h3><span class="a">الأنشطة</span><span class="e">Activities</span></h3><p><span class="a">عضوة في منصة مسبار، وأشارك في فعاليات جمعية هواة اللاسلكي وفلك، وأصنع محتوى عربيًا عن تقنيات الفضاء.</span><span class="e">Misbar Space member; Saudi Amateur Radio Society and Falak events; Arabic content about space technology.</span></p></div>
+      <div><h3><span class="a">اللغات</span><span class="e">Languages</span></h3><p><span class="a">العربية: اللغة الأم. الإنجليزية: ممتاز.</span><span class="e">Arabic: native. English: excellent.</span></p></div>
     </div>
   </div>
+</section>
 
-  <section class="two">
+<style>
+.contact{background:var(--panel);color:#ECEDEF;border-top:0}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(32px,6vw,80px);align-items:end}
+.contact h2{font-size:clamp(2.25rem,5vw,3.75rem)}
+.contact .lead{color:#959CA6;margin-top:16px;max-width:44ch}
+.cl{display:grid;border-top:1px solid #2A2E36}
+.cl>*{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-block:18px;border-bottom:1px solid #2A2E36;text-decoration:none;font-size:1.0625rem;min-height:44px}
+.cl span.k{color:#959CA6;font-size:.875rem}
+.cl a:hover .v{color:#A9BCD6}
+.cl .v{font-family:"IBM Plex Sans",sans-serif;font-weight:300;overflow-wrap:anywhere;transition:color .2s}
+.cl button{background:none;border:1px solid #3A3F48;color:#ECEDEF;padding:6px 14px;font-size:.8125rem;border-radius:2px;min-height:36px}
+.cl button:hover{border-color:#ECEDEF}
+footer{background:var(--panel);color:#6E747D;font-size:.8125rem}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;padding-block:24px calc(24px + env(safe-area-inset-bottom,0px));border-top:1px solid #2A2E36}
+@media (max-width:820px){.contact .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec contact" id="contact">
+  <div class="wrap">
     <div>
-      <h2><span class="a">الشهادات والتدريب</span><span class="e">Certificates &amp; training</span></h2>
-      <ul class="list">
-        <li><span class="a">أساسيات أمن الشبكات وتحليلها</span><span class="e">Network Security &amp; Analysis Fundamentals</span><small><span class="a">نادي طويق، جامعة الأمير سطام · أكتوبر 2026</span><span class="e">Tuwaiq Club, PSAU · Oct 2026</span></small></li>
-        <li><span class="a">برمجة قواعد البيانات بلغة PL/SQL</span><span class="e">Database Programming with PL/SQL</span><small><span class="a">أكاديمية Oracle · مايو 2026</span><span class="e">Oracle Academy · May 2026</span></small></li>
-        <li><span class="a">أساسيات مسابقات VEX العالمية</span><span class="e">Fundamentals of Global VEX Competitions</span><small><span class="a">الكلية التقنية الرقمية · أكتوبر 2025</span><span class="e">Digital Technical College · Oct 2025</span></small></li>
-        <li><span class="a">IT Essentials (ITE 7.01)</span><span class="e">IT Essentials (ITE 7.01)</span><small><span class="a">أكاديمية Cisco للشبكات</span><span class="e">Cisco Networking Academy</span></small></li>
-      </ul>
+      <h2><span class="a">لنتواصل</span><span class="e">Get in touch</span></h2>
+      <p class="lead"><span class="a">يسعدني التواصل بخصوص فرص العمل والمشاريع التقنية والتعاون.</span><span class="e">I welcome conversations about job opportunities, technical projects and collaboration.</span></p>
     </div>
-    <div>
-      <h2><span class="a">القيادة والتطوع</span><span class="e">Leadership &amp; volunteering</span></h2>
-      <ul class="list">
-        <li><span class="a">نظّمت زيارة لـ 33 طالبة إلى منارة الرياض</span><span class="e">Organized a visit for 33 students to Manarat Al-Riyadh</span><small><span class="a">لاستلهام أفكار مشاريع التخرج · 28–29 أكتوبر 2026</span><span class="e">To inspire graduation project ideas · 28–29 Oct 2026</span></small></li>
-        <li><span class="a">مدرّبة ورشة «تعلم برمجة الروبوت»</span><span class="e">Workshop instructor: “Learn Robot Programming”</span><small><span class="a">الكلية التقنية الرقمية</span><span class="e">Digital Technical College</span></small></li>
-        <li><span class="a">21 ساعة تطوع موثقة</span><span class="e">21 certified volunteer hours</span><small><span class="a">المنصة الوطنية للعمل التطوعي</span><span class="e">National Volunteering Platform</span></small></li>
-        <li><span class="a">يوم اليتيم العربي</span><span class="e">Arab Orphan Day</span><small><span class="a">جمعية تكامل الصحية · مارس 2025 · 16 ساعة</span><span class="e">Health Integration Association · Mar 2025 · 16 hours</span></small></li>
-        <li><span class="a">تنظيم لقاء تقنية المستجدات</span><span class="e">Organizing the new students meeting</span><small><span class="a">الكلية التقنية الرقمية · فبراير 2026 · 5 ساعات</span><span class="e">Digital Technical College · Feb 2026 · 5 hours</span></small></li>
-      </ul>
+    <div class="cl">
+      <div><span class="k"><span class="a">البريد</span><span class="e">Email</span></span><span style="display:flex;gap:12px;align-items:center;flex-wrap:wrap;justify-content:flex-end"><a class="v" id="mail" dir="ltr" href="mailto:dno.alanazi8@gmail.com">dno.alanazi8@gmail.com</a><button id="copy" type="button"><span class="a">نسخ</span><span class="e">Copy</span></button></span></div>
+      <a href="https://www.linkedin.com/in/dana-alanazi-675b07391" target="_blank" rel="noopener"><span class="k">LinkedIn</span><span class="v" dir="ltr">dana-alanazi</span></a>
+      <a href="https://github.com/Dalanazi/Dalanazi" target="_blank" rel="noopener"><span class="k">GitHub</span><span class="v" dir="ltr">Dalanazi</span></a>
+      <a href="Dana_Alanazi_CV.pdf" target="_blank" rel="noopener"><span class="k"><span class="a">السيرة الذاتية</span><span class="e">CV</span></span><span class="v">PDF</span></a>
     </div>
-  </section>
+  </div>
+</section>
+<footer><div class="wrap"><span><span class="a">© 2026 دانا محمد العنزي</span><span class="e">© 2026 Dana Mohammad Alanazi</span></span><span><span class="a">الرياض، المملكة العربية السعودية</span><span class="e">Riyadh, Saudi Arabia</span></span></div></footer>
 
-  <section class="acts">
-    <div>
-      <h3><span class="a">الأنشطة</span><span class="e">Activities</span></h3>
-      <p><span class="a">عضوة في منصة مسبار · فعاليات جمعية هواة اللاسلكي وفلك · إنفوجرافيك ومحتوى عربي عن تقنيات الفضاء</span><span class="e">Misbar Space member · Saudi Amateur Radio Society and Falak events · Space infographics and Arabic content</span></p>
-    </div>
-    <div>
-      <h3><span class="a">اللغات</span><span class="e">Languages</span></h3>
-      <p><span class="a">العربية: اللغة الأم · الإنجليزية: ممتاز</span><span class="e">Arabic: native · English: excellent</span></p>
-    </div>
-  </section>
-
-  <section class="contact" id="contact">
-    <h2><span class="a">لنتواصل</span><span class="e">Get in touch</span></h2>
-    <p class="pitch"><span class="a">شغوفة بالتعلم وتوسيع مهاراتي في مجالات متنوعة.</span><span class="e">Passionate about learning and broadening my skills across fields.</span></p>
-    <p class="a">يسعدني تواصلكم للتعاون في المشاريع التقنية والمسابقات وورش العمل.</p>
-    <p class="e">I welcome conversations about tech projects, competitions, and workshops.</p>
-    <div class="row">
-      <span class="addr mono" id="mail" dir="ltr">dno.alanazi8@gmail.com</span>
-      <button id="copy" type="button"><span id="copyA" class="a">نسخ البريد</span><span id="copyE" class="e">Copy email</span></button>
-      <a href="https://www.linkedin.com/in/dana-alanazi-675b07391" target="_blank" rel="noopener">LinkedIn</a>
-      <a href="https://github.com/Dalanazi/Dalanazi" target="_blank" rel="noopener">GitHub</a>
-      <a class="cv" href="https://dalanazi.github.io/Dana_Alanazi_CV.pdf" target="_blank" rel="noopener"><span class="a">تحميل السيرة الذاتية</span><span class="e">Download CV</span></a>
-    </div>
-  </section>
-</div>
-
+<script>
+{
+const root=document.documentElement;
+function setLang(l){root.dataset.lang=l;root.lang=l;root.dir=l==='ar'?'rtl':'ltr';}
+function route(){if(location.hash==='#en')setLang('en');else if(location.hash==='#ar')setLang('ar');}
+route();addEventListener('hashchange',route);
+document.getElementById('lang').addEventListener('click',()=>{const n=root.dataset.lang==='ar'?'en':'ar';setLang(n);try{history.replaceState(null,'','#'+n)}catch(e){}});
+document.getElementById('copy').addEventListener('click',function(){const b=this;if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText('dno.alanazi8@gmail.com').then(()=>{b.querySelector('.a').textContent='تم النسخ';b.querySelector('.e').textContent='Copied';},()=>{});});
+const links=[...document.querySelectorAll('.bar nav a')];
+const spy=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id));});},{rootMargin:'-45% 0px -50% 0px'});
+links.forEach(a=>{const s=document.querySelector(a.getAttribute('href'));if(s)spy.observe(s);});
+const lb=document.getElementById('lb'),lbi=document.getElementById('lbi'),lbc=document.getElementById('lbc');let lbFrom=null,lbList=[],lbAt=0;
+const lbShow=()=>{lbi.src='gal/'+lbList[lbAt]+'.jpg';lbi.alt=lbFrom.getAttribute('aria-label');lbc.textContent=(lbAt+1)+' / '+lbList.length;};
+const lbStep=d=>{lbAt=(lbAt+d+lbList.length)%lbList.length;lbShow();};
+const lbClose=()=>{lb.hidden=true;lbi.removeAttribute('src');if(lbFrom)lbFrom.focus();};
+document.querySelectorAll('.cover').forEach(b=>b.addEventListener('click',()=>{lbFrom=b;lbList=b.dataset.g.split(',');lbAt=0;lbShow();lb.hidden=false;document.getElementById('lbx').focus();}));
+document.getElementById('lbx').addEventListener('click',lbClose);
+document.getElementById('lbp').addEventListener('click',()=>lbStep(-1));
+document.getElementById('lbn').addEventListener('click',()=>lbStep(1));
+lb.addEventListener('click',e=>{if(e.target===lb)lbClose();});
+addEventListener('keydown',e=>{if(lb.hidden)return;if(e.key==='Escape')lbClose();if(e.key==='ArrowLeft')lbStep(-1);if(e.key==='ArrowRight')lbStep(1);});
+}
+</script>
 <script>
 (function () {
   var calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
   var VS = 'attribute vec3 p,n,c;attribute vec2 u;uniform mat4 R,P;uniform vec3 T;varying vec3 N,C;varying vec2 V;void main(){vec4 w=R*vec4(p+T,1.);N=(R*vec4(n,0.)).xyz;C=c;V=u;gl_Position=P*vec4(w.x,w.y+Y,w.z-D,1.);}';
-  var FS = 'precision mediump float;varying vec3 N,C;varying vec2 V;uniform float G;uniform sampler2D S;void main(){vec3 a=normalize(N);float k=max(dot(a,normalize(vec3(.45,.6,.75))),0.);float f=max(dot(a,normalize(vec3(-.8,-.2,.4))),0.);vec3 b=G>1.5?texture2D(S,V).rgb:C;vec3 o=G>.5?b:b*(.5+.62*k)+vec3(.21,.88,.82)*.14*f;gl_FragColor=vec4(o,1.);}';
+  var FS = 'precision mediump float;varying vec3 N,C;varying vec2 V;uniform float G;uniform sampler2D S;void main(){vec3 a=normalize(N);float k=max(dot(a,normalize(vec3(.45,.6,.75))),0.);float f=max(dot(a,normalize(vec3(-.8,-.2,.4))),0.);vec3 b=G>1.5?texture2D(S,V).rgb:C;vec3 o=G>.5?b:b*(.5+.62*k)+vec3(.62,.7,.82)*.12*f;gl_FragColor=vec4(o,1.);}';
 
   function Geo() { this.d = []; }
   Geo.prototype.tri = function (a, b, c, na, nb, nc, col, ua, ub, uc) {
@@ -724,163 +613,46 @@ section { scroll-margin-top: 84px; }
 })();
 </script>
 <script>
-(function () {
-  var app = document.getElementById('app');
-  function setLang(l) {
-    app.dataset.lang = l; app.lang = l; app.dir = l === 'ar' ? 'rtl' : 'ltr';
-    document.documentElement.lang = l;
+{
+const cv=document.getElementById('bg'),cx=cv.getContext('2d'),probe=document.getElementById('probe');
+const still=matchMedia('(prefers-reduced-motion: reduce)');
+const G=34;let W=0,H=0,D=1,cols=0,rows=0,steel='#2F4A6D',ink='#14161A',dots=null,mx=-999,my=-999,tx=-999,ty=-999,sy=0,run=true;
+function rgba(c,a){const m=c.match(/[\d.]+/g);return m?`rgba(${m[0]},${m[1]},${m[2]},${a})`:c;}
+function colors(){const cs=getComputedStyle(probe);steel=cs.color;ink=cs.backgroundColor;}
+function grid(){dots=document.createElement('canvas');dots.width=G*D;dots.height=G*D;const g=dots.getContext('2d');g.scale(D,D);g.fillStyle=rgba(ink,.13);g.beginPath();g.arc(G/2,G/2,.9,0,7);g.fill();}
+function size(){D=Math.min(devicePixelRatio||1,2);W=innerWidth;H=innerHeight;cv.width=W*D;cv.height=H*D;cols=Math.ceil(W/G)+2;rows=Math.ceil(H/G)+2;colors();grid();}
+const P=[],N=16,dirs=[[1,0],[0,1],[-1,0],[0,-1]];
+function spawn(p){p.x=Math.floor(Math.random()*cols);p.y=Math.floor(Math.random()*rows);p.d=Math.floor(Math.random()*4);p.t=0;p.v=.018+Math.random()*.022;p.trail=[[p.x,p.y]];p.life=0;p.max=140+Math.random()*260;p.len=5+Math.floor(Math.random()*6);return p;}
+for(let i=0;i<N;i++){const p=spawn({});p.life=Math.random()*p.max;P.push(p);}
+function step(p){p.t+=p.v;p.life++;
+  if(p.t>=1){p.t-=1;p.x+=dirs[p.d][0];p.y+=dirs[p.d][1];p.trail.push([p.x,p.y]);if(p.trail.length>p.len)p.trail.shift();
+    const r=Math.random();if(r<.22)p.d=(p.d+1)%4;else if(r<.44)p.d=(p.d+3)%4;}
+  if(p.life>p.max||p.x<-1||p.y<-1||p.x>cols||p.y>rows)spawn(p);}
+function draw(){
+  cx.setTransform(D,0,0,D,0,0);cx.clearRect(0,0,W,H);
+  const off=-(sy*.12)%G;
+  cx.save();cx.translate(0,off);cx.fillStyle=cx.createPattern(dots,'repeat');cx.setTransform(1,0,0,1,0,off*D);cx.fillRect(0,-G*D,W*D,(H+2*G)*D);cx.restore();
+  cx.setTransform(D,0,0,D,0,0);
+  if(tx>-900){mx+=(tx-mx)*.06;my+=(ty-my)*.06;const g=cx.createRadialGradient(mx,my,0,mx,my,320);g.addColorStop(0,rgba(steel,.10));g.addColorStop(1,rgba(steel,0));cx.fillStyle=g;cx.fillRect(mx-320,my-320,640,640);}
+  cx.lineCap='round';cx.lineJoin='round';
+  for(const p of P){
+    const fade=Math.min(1,p.life/40,(p.max-p.life)/40);if(fade<=0)continue;
+    const hx=(p.x+dirs[p.d][0]*p.t)*G+G/2,hy=(p.y+dirs[p.d][1]*p.t)*G+G/2+off;
+    const pts=p.trail.map(q=>[q[0]*G+G/2,q[1]*G+G/2+off]);pts.push([hx,hy]);
+    for(let i=1;i<pts.length;i++){const a=i/(pts.length-1);cx.strokeStyle=rgba(steel,.55*a*fade);cx.lineWidth=1.3;cx.beginPath();cx.moveTo(pts[i-1][0],pts[i-1][1]);cx.lineTo(pts[i][0],pts[i][1]);cx.stroke();}
+    cx.fillStyle=rgba(steel,.9*fade);cx.beginPath();cx.arc(hx,hy,2,0,7);cx.fill();
+    cx.fillStyle=rgba(steel,.14*fade);cx.beginPath();cx.arc(hx,hy,7,0,7);cx.fill();
   }
-  function route() { if (location.hash === '#en') setLang('en'); else if (location.hash === '#ar') setLang('ar'); }
-  route(); addEventListener('hashchange', route);
-  document.getElementById('lang').addEventListener('click', function () {
-    var next = app.dataset.lang === 'ar' ? 'en' : 'ar';
-    setLang(next); try { location.hash = next; } catch (e) {}
-    scrollTo(0, 0);
-  });
-
-  document.getElementById('copy').addEventListener('click', function () {
-    var a = document.getElementById('copyA'), e = document.getElementById('copyE');
-    function done() { a.textContent = 'تم النسخ'; e.textContent = 'Copied'; }
-    function pick() { var r = document.createRange(); r.selectNodeContents(document.getElementById('mail')); var s = getSelection(); s.removeAllRanges(); s.addRange(r); }
-    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText('dno.alanazi8@gmail.com').then(done, pick); else pick();
-  });
-
-  var c = document.getElementById('sky'), x = c.getContext('2d'), calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var st = [], W = 0, H = 0, sk = 0, me = null, last = 0, nx = 3000;
-  function seed() {
-    var d = Math.min(devicePixelRatio || 1, 2), s = 7;
-    W = innerWidth; H = innerHeight; c.width = W * d; c.height = H * d; x.setTransform(d, 0, 0, d, 0, 0);
-    function r() { s = (s * 16807) % 2147483647; return s / 2147483647; }
-    st = [];
-    for (var i = 0, n = Math.round(W * H / 9000); i < n; i++) st.push({ x: r() * W, y: r() * H, z: .4 + r() * 1.2, a: .12 + r() * .4, p: r() * 6.3, s: .4 + r() * 1.1, g: r() > .85 });
-  }
-  function draw(t) {
-    x.clearRect(0, 0, W, H);
-    st.forEach(function (o) {
-      x.globalAlpha = o.a * (calm ? 1 : .6 + .4 * Math.sin(t / 900 * o.s + o.p));
-      x.fillStyle = o.g ? '#D2B06A' : '#F3F5F9';
-      x.beginPath(); x.arc(o.x, (o.y - sk * o.z * .04 + H * 4) % H, o.z, 0, 7); x.fill();
-    });
-    if (me) {
-      var q = (t - me.t) / 900;
-      if (q > 1) me = null; else {
-        var mx = me.x - 320 * q, my = me.y + 150 * q, g = x.createLinearGradient(mx, my, mx + 90, my - 42);
-        g.addColorStop(0, 'rgba(243,245,249,.85)'); g.addColorStop(1, 'rgba(243,245,249,0)');
-        x.globalAlpha = 1 - q; x.strokeStyle = g; x.lineWidth = 1.5; x.beginPath(); x.moveTo(mx, my); x.lineTo(mx + 90, my - 42); x.stroke();
-      }
-    }
-    x.globalAlpha = 1;
-  }
-  seed(); draw(0); addEventListener('resize', function () { seed(); draw(performance.now()); });
-  var tty = document.getElementById('tty'), lines = [].map.call(tty.children, function (d) { return [d.className, d.textContent]; });
-  var halted = false, caretEl = null;
-  if (!calm && 'IntersectionObserver' in window) {
-    var timer = null, n = 0, ci = 0, on = false, car = document.createElement('span'); car.className = 'caret';
-    function step() {
-      if (!on || halted) { timer = null; return; }
-      if (n >= lines.length) { n = 0; ci = 0; timer = setTimeout(function () { if (!halted) tty.textContent = ''; step(); }, 3500); return; }
-      var L = lines[n], d = tty.children[n];
-      if (!d) { d = document.createElement('div'); d.className = L[0]; tty.appendChild(d); }
-      if (L[0] !== 'c') { d.textContent = L[1]; n++; timer = setTimeout(step, 320); return; }
-      ci++; d.textContent = L[1].slice(0, ci); d.appendChild(car);
-      if (ci >= L[1].length) { n++; ci = 0; timer = setTimeout(function () { if (car.parentNode) car.parentNode.removeChild(car); step(); }, 380); } else timer = setTimeout(step, 42);
-    }
-    new IntersectionObserver(function (e) {
-      on = e[0].isIntersecting;
-      if (on && !timer) { if (!tty.dataset.run) { tty.dataset.run = 1; tty.textContent = ''; n = 0; ci = 0; } step(); }
-    }).observe(tty);
-
-  }
-
-  var BOOK = {
-    help: { a: ['الأوامر: whoami · skills · projects · awards · volunteer · contact · clear'], e: ['Commands: whoami · skills · projects · awards · volunteer · contact · clear'] },
-    whoami: { a: ['دانا العنزي، طالبة تقنية برمجة وتطوير ويب في الرياض.', 'أحب برمجة العتاد، وأتجه نحو الأمن السيبراني والذكاء الاصطناعي.'], e: ['Dana Alanazi, Programming and Web Development student in Riyadh.', 'I like hardware programming and I am heading toward cybersecurity and AI.'] },
-    skills: { a: ['العتاد: Arduino, ESP32, LoRa, GPS, الروبوتات', 'البرمجيات: Android Studio, PHP, Git, PL/SQL', 'الأمن: أساسيات الشبكات والأمن'], e: ['Hardware: Arduino, ESP32, LoRa, GPS, robotics', 'Software: Android Studio, PHP, Git, PL/SQL', 'Security: networking and security basics'] },
-    projects: { a: ['جهاز عون: الميدالية الفضية في سيف 2026، والمركز الثالث والجائزة الخاصة للاحتضان في STIEX 2026، وطلب براءة مقدَّم', 'MS SmartScan: المركز الأول في ريادة AI، والميدالية البرونزية في نبض الابتكار', 'Authentic Doc: منصة التحقق من الشهادات', 'منصة إرث: حفظ الإرث الرقمي وإيصاله بأمان'], e: ['Aoun: Silver Medal at SAIF 2026, 3rd place & Special Incubation Award at STIEX 2026, patent application filed', 'MS SmartScan: 1st place, Riyada AI Hackathon; Bronze Medal, Nabd Al-Ebtikar Hackathon', 'Authentic Doc: certificate verification platform', 'Irth: digital inheritance platform'] },
-    awards: { a: ['الميدالية البرونزية: هاكاثون نبض الابتكار بجامعة المعرفة (MS SmartScan)', 'المركز الثالث + الجائزة الخاصة للاحتضان من موطن الحلول: STIEX 2026 (عون)', 'الميدالية الفضية: مسابقة ومعرض سيف 2026 (عون)', 'المركز الأول: هاكاثون ريادة AI', 'Tournament Finalists: ترشّحت للمنتخب السعودي للروبوت مع فريق TVTCR1', 'المركز الثالث: ساتثون 2', 'تأهل للمرحلة الحضورية: مهاراثون مع فريق ميزان', 'جائزة التميز: RATK_2025', 'جائزة البناء: بطولة VEX الوطنية، فئة الجامعات'], e: ['Bronze Medal: Nabd Al-Ebtikar Hackathon, Almaarefa University (MS SmartScan)', '3rd place + Special Incubation Award (Mawten Al-Hulool): STIEX 2026 (Aoun)', 'Silver Medal: SAIF 2026 Exhibition & Competition (Aoun)', '1st place: Riyada AI Hackathon', 'Tournament Finalists: nominated to the Saudi national robotics team with TVTCR1', '3rd place: Satthon 2', 'In-person stage: Maharathon with Team MIZAN', 'Excellence Award: RATK_2025', 'Build Award: National VEX Championship, University Category'] },
-    volunteer: { a: ['21 ساعة تطوع موثقة في المنصة الوطنية للعمل التطوعي'], e: ['21 certified volunteer hours on the National Volunteering Platform'] },
-    contact: { a: ['dno.alanazi8@gmail.com'], e: ['dno.alanazi8@gmail.com'] }
-  };
-  var ALIAS = { 'مساعدة': 'help', 'من': 'whoami', 'مهارات': 'skills', 'المهارات': 'skills', 'مشاريع': 'projects', 'المشاريع': 'projects', 'إنجازات': 'awards', 'الإنجازات': 'awards', 'جوائز': 'awards', 'تطوع': 'volunteer', 'تواصل': 'contact', achievements: 'awards', ls: 'projects' };
-  function say(cls, t) { var d = document.createElement('div'); d.className = cls; d.dir = cls === 'c' ? 'ltr' : 'auto'; d.textContent = t; tty.appendChild(d); }
-  function run(raw) {
-    var cmd = raw.trim(), key = cmd.toLowerCase(), L = app.dataset.lang === 'en' ? 'e' : 'a';
-    if (!cmd) return;
-    if (!halted) { halted = true; tty.dataset.run = 1; tty.textContent = ''; }
-    say('c', cmd);
-    key = ALIAS[key] || key;
-    if (key === 'clear') tty.textContent = '';
-    else if (key === 'sudo hire dana') { say('o', '[ok] access granted'); BOOK.contact[L].forEach(function (t) { say('o', t); }); }
-    else if (BOOK[key]) BOOK[key][L].forEach(function (t) { say('o', t); });
-    else say('w', L === 'a' ? 'الأمر غير موجود. جرّب help' : 'Command not found. Try help');
-    tty.scrollTop = tty.scrollHeight;
-  }
-  var cmdIn = document.getElementById('cmdin');
-  document.getElementById('cmd').addEventListener('submit', function (e) { e.preventDefault(); run(cmdIn.value); cmdIn.value = ''; });
-  document.querySelectorAll('.hints button').forEach(function (b) { b.addEventListener('click', function () { run(b.textContent); }); });
-
-  var bot = document.getElementById('bot'), sayEl = document.getElementById('say'), w1 = document.getElementById('w1'), w2 = document.getElementById('w2');
-  var botX = 0, sayT = null, walkT = null, ptT = null, lastY = scrollY, clicks = 0;
-  var SAY = {
-    top: ['أهلًا! أنا دليلك في صفحة دانا. نزّل معي', 'Hi! I am your guide to Dana\'s page. Scroll with me'],
-    projects: ['هذي مشاريعها الرئيسية', 'Her featured projects'],
-    contact: ['لا تتردد، راسلها!', 'Go ahead, send her a message!']
-  };
-  var FUN = [['بيب بوب!', 'Beep boop!'], ['اكتب في الطرفية: sudo hire dana', 'Type in the terminal: sudo hire dana'], ['طموحها أبعد من المدار', 'Her ambition reaches beyond orbit']];
-  function speak(pair) {
-    sayEl.textContent = pair[app.dataset.lang === 'en' ? 1 : 0];
-    sayEl.classList.add('show'); place();
-    bot.classList.add('point'); clearTimeout(ptT); ptT = setTimeout(function () { bot.classList.remove('point'); }, 1400);
-    clearTimeout(sayT); sayT = setTimeout(function () { sayEl.classList.remove('show'); }, 3800);
-  }
-  function place() {
-    var W = document.documentElement.clientWidth, bw = bot.offsetWidth, m = document.documentElement.scrollHeight - innerHeight, q = m > 0 ? Math.min(1, scrollY / m) : 0;
-    var span = W - bw - 16, rtl = app.dir === 'rtl';
-    botX = 8 + (calm ? (rtl ? 0 : span) : (rtl ? span * (1 - q) : span * q));
-    bot.style.transform = 'translateX(' + botX + 'px)';
-    var sw = sayEl.offsetWidth; sayEl.style.left = Math.max(8, Math.min(W - sw - 8, botX + bw / 2 - sw / 2)) + 'px';
-    var a = scrollY * .7;
-    w1.setAttribute('transform', 'rotate(' + a + ' 24 73)'); w2.setAttribute('transform', 'rotate(' + a + ' 44 73)');
-  }
-  addEventListener('scroll', function () {
-    place();
-    if (Math.abs(scrollY - lastY) > 1 && !calm) { bot.classList.add('walk'); clearTimeout(walkT); walkT = setTimeout(function () { bot.classList.remove('walk'); }, 220); }
-    lastY = scrollY;
-  }, { passive: true });
-  addEventListener('resize', place); place();
-  bot.addEventListener('click', function () { speak(FUN[clicks++ % FUN.length]); });
-  document.getElementById('lang').addEventListener('click', function () { setTimeout(place, 0); });
-  if ('IntersectionObserver' in window) {
-    var said = {}, watch = { projects: document.getElementById('projects'), contact: document.getElementById('contact') };
-    var sio = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting && !said[e.target.dataset.bot]) { said[e.target.dataset.bot] = 1; speak(SAY[e.target.dataset.bot]); } }); }, { rootMargin: '-45% 0px -45% 0px' });
-    Object.keys(watch).forEach(function (k) { watch[k].dataset.bot = k; sio.observe(watch[k]); });
-  }
-  setTimeout(function () { speak(SAY.top); }, 1200);
-
-  var lb = document.getElementById('lb'), lbi = document.getElementById('lbi'), lbc = document.getElementById('lbc'), lbFrom = null, lbList = [], lbAt = 0;
-  function lbShow() { lbi.src = 'gal/' + lbList[lbAt] + '.jpg'; lbi.alt = lbFrom.getAttribute('aria-label'); lbc.textContent = (lbAt + 1) + ' / ' + lbList.length; }
-  function lbStep(d) { lbAt = (lbAt + d + lbList.length) % lbList.length; lbShow(); }
-  function lbClose() { lb.hidden = true; lbi.removeAttribute('src'); if (lbFrom) lbFrom.focus(); }
-  document.querySelectorAll('.cover').forEach(function (b) { b.addEventListener('click', function () { lbFrom = b; lbList = b.dataset.g.split(','); lbAt = 0; lbShow(); lb.hidden = false; document.getElementById('lbx').focus(); }); });
-  document.getElementById('lbx').addEventListener('click', lbClose);
-  document.getElementById('lbp').addEventListener('click', function () { lbStep(-1); });
-  document.getElementById('lbn').addEventListener('click', function () { lbStep(1); });
-  lb.addEventListener('click', function (e) { if (e.target === lb) lbClose(); });
-  addEventListener('keydown', function (e) { if (lb.hidden) return; if (e.key === 'Escape') lbClose(); if (e.key === 'ArrowLeft') lbStep(-1); if (e.key === 'ArrowRight') lbStep(1); });
-
-  var bar = document.getElementById('bar');
-  function prog() { var m = document.documentElement.scrollHeight - innerHeight; bar.style.width = (m > 0 ? scrollY / m * 100 : 0) + '%'; }
-  addEventListener('scroll', prog, { passive: true }); prog();
-
-  if (calm) { var ob = document.getElementById('orbits'); if (ob.pauseAnimations) ob.pauseAnimations(); }
-  else if ('IntersectionObserver' in window) {
-    var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.remove('rise'); io.unobserve(e.target); } }); }, { threshold: .06 });
-    document.querySelectorAll('.project, .course, .log li, .skills > div, .two > div, .contact').forEach(function (el) {
-      if (el.getBoundingClientRect().top > innerHeight) { el.classList.add('go', 'rise'); io.observe(el); }
-    });
-  }
-})();
+}
+function loop(){requestAnimationFrame(loop);if(!run||still.matches)return;P.forEach(step);draw();}
+size();for(let i=0;i<120;i++)P.forEach(step);draw();loop();
+addEventListener('resize',()=>{size();draw();});
+addEventListener('scroll',()=>{sy=scrollY;if(still.matches)draw();},{passive:true});
+addEventListener('pointermove',e=>{if(e.pointerType!=='mouse')return;if(tx<-900){mx=e.clientX;my=e.clientY;}tx=e.clientX;ty=e.clientY;},{passive:true});
+document.addEventListener('visibilitychange',()=>{run=!document.hidden;});
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change',()=>{colors();grid();draw();});
+new MutationObserver(()=>{colors();grid();draw();}).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
+}
 </script>
-
 </body>
 </html>
